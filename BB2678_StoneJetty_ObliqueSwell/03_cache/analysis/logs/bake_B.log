@@ -1,0 +1,12 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+p13 paddle_samples {"1": -10.5791, "8": -10.4465, "36": -8.8969, "68": -7.8397, "96": -8.6865, "120": -9.4234, "144": -9.55, "171": -9.55, "204": -9.55, "234": -9.5589, "280": -9.808, "342": -10.272, "384": -10.35}
+Info: Saved "jetty.blend"
+{"blender": "4.2.23 LTS", "build": "d0cbe84903e8", "case": "B", "mode": "smoke", "resolution": 112, "end": 384, "fps": 24, "enabled": false, "camera": [[0.9455186128616333, -0.2530461251735687, 0.20484693348407745, 6.374658584594727], [0.32556813955307007, 0.7348994016647339, -0.5949186682701111, -15.503816604614258], [-3.715212315569261e-08, 0.6291983127593994, 0.7772448062896729, 21.450000762939453], [0.0, 0.0, 0.0, 1.0]], "ortho": 13.399999618530273, "domain": [28.0, 24.0, 8.0], "origin": [-12.0, -11.0, -2.666667], "scale": 0.28999999165534973, "cache": "blendcache_jetty", "code": "6d25e5d8856f48acee986f1accf657609d79b50a6191c8034d36d4b889b7daf2", "pulse_frames": 30}
+Blender 4.2.23 LTS (hash d0cbe84903e8 built 2026-07-21 01:34:46)
+Info: Fluid: Bake All complete! (454.18)
+{"blender": "4.2.23 LTS", "build": "d0cbe84903e8", "case": "B", "mode": "smoke", "resolution": 112, "end": 384, "fps": 24, "enabled": false, "camera": [[0.9455186128616333, -0.2530461251735687, 0.20484693348407745, 6.374658584594727], [0.32556813955307007, 0.7348994016647339, -0.5949186682701111, -15.503816604614258], [-3.715212315569261e-08, 0.6291983127593994, 0.7772448062896729, 21.450000762939453], [0.0, 0.0, 0.0, 1.0]], "ortho": 13.399999618530273, "domain": [28.0, 24.0, 8.0], "origin": [-12.0, -11.0, -2.666667], "scale": 0.28999999165534973, "cache": "blendcache_jetty", "code": "6d25e5d8856f48acee986f1accf657609d79b50a6191c8034d36d4b889b7daf2", "pulse_frames": 30, "bake_s": 454.6343997999793, "data": true, "mesh": true, "particles": true, "last": 384}
+Info: Saved "jetty.blend"
+p13 completed B B
+
+Blender quit
+Error: Not freed memory blocks: 3, total unfreed memory 1.724281 MB

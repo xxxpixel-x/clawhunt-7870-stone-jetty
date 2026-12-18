@@ -1,0 +1,2 @@
+shot,title,first,last,count,fps,seconds,projection,lens_mm,push_in_m,initial_depression_deg,incident_deg,master,frames,project,control,notes
+01,North Channel,1,384,384,24,16,perspective,68,4.05,31,35,07_output/BB2678_final_16s_24fps.mp4,04_render/shot_01/jetty_%04d.png,01_project/BB2678_stone_jetty_v01.blend,01_project/B_North_Channel.blend,"Silent continuous push-in. Approach F64 / spray F148 / run-up F149 / head F200 / lee F296 / residual F384."

@@ -1,0 +1,28 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+scan B F384 (3.0s)
+scan B F320 (10.2s)
+scan B F256 (18.9s)
+scan B F192 (27.7s)
+scan B F128 (35.7s)
+scan B F64 (44.2s)
+p13 scanned B in 118.6s
+
+========================================================================
+SCORECARD: r42  (solve A=470.7s B=454.6s)
+========================================================================
+[Impact]  A wind95=1.896m @F149 (B=1.297m @F121), spray_above=690 (clear15=180) @F148
+[Core]    solid_flags=0 core_abs=0.0000 over_plus=1.915
+[Paths]   PASS_FULL=False
+          F280: A_full= 6.41% (218/3402) B_full=2.43% | A_up= 7.86% | latest=144.23239366710186 post_peak=0 wind_turn=0
+          F296: A_full= 7.37% (247/3350) B_full=2.61% | A_up= 6.57% | latest=148.48748230934143 post_peak=0 wind_turn=0
+          F312: A_full= 7.91% (265/3350) B_full=2.80% | A_up= 4.57% | latest=152.00694769062102 post_peak=3 wind_turn=0
+[Faces]   F280-312 FULL center: Aboth=13/33 (As=+0.021 An=+0.053) delta=+0.0704 PASS=False (9-box pass=0/9)
+          F280-312 UP   center: Aboth= 0/33 (As=+0.165 An=-0.089) delta=+0.0622 PASS=False (9-box pass=1/9)
+[Deck A]  F280-384 root_frames_with_sup=105/105 max_sup=17 | F384: sup=7 mesh=69 (gt184=98) zmax=2.047
+[Tail B]  F380: zmax=0.737m pairs=2 steep=1.13 spray_high=54 | F352-384 max: zmax=0.753 pairs=14 spray_high=272
+[Foam A]  F280-312 tracks=104/369 med_disp=0.245m (B=27/423)
+========================================================================
+Blender 4.2.23 LTS (hash d0cbe84903e8 built 2026-07-21 01:34:46)
+Read blend: "BAKE\B\jetty.blend"
+
+Blender quit

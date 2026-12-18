@@ -1,0 +1,6 @@
+# Preserve the exact bytes recorded in the published checksums.
+* -text
+*.blend binary
+*.png binary
+*.jpg binary
+*.mp4 binary

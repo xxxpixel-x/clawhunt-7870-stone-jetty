@@ -1,0 +1,26 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Blender 4.0.2 (hash 9be62e85b727 built 2023-12-05 13:01:12)
+Read blend: "PACKAGE\05_edit\North_Channel_Edit.blend"
+Saved: 'BAKE\compat_40c\compat_0001.png'
+Time: 00:00.54 (Saving: 00:00.41)
+
+Warning: File written by newer Blender binary (402.68), expect loss of data!
+COMPAT 05_edit/North_Channel_Edit.blend 1 11195161
+Saved: 'BAKE\compat_40c\compat_0192.png'
+Time: 00:00.54 (Saving: 00:00.39)
+
+COMPAT 05_edit/North_Channel_Edit.blend 192 10846739
+Saved: 'BAKE\compat_40c\compat_0384.png'
+Time: 00:00.56 (Saving: 00:00.40)
+
+COMPAT 05_edit/North_Channel_Edit.blend 384 11006509
+Read blend: "PACKAGE\01_project\BB2678_stone_jetty_v01.blend"
+Saved: 'BAKE\compat_40c\compat_0146.png'
+Time: 01:19.45 (Saving: 00:00.93)
+
+Warning: File written by newer Blender binary (402.68), expect loss of data!
+COMPAT 01_project/BB2678_stone_jetty_v01.blend 146 10972477
+
+Blender quit
+Error: Not freed memory blocks: 8, total unfreed memory 0.000183 MB
+Repeated region type and regiondata warnings omitted. Use the original Blender 4.2.23 LTS build to edit.

@@ -1,0 +1,82 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Project B_North_Channel.blend {'engine': 'CYCLES', 'spp': 96, 'scale': 3, 'objects': 348, 'camera': [[-0.3739882707595825, 0.4770839214324951, -0.7953135371208191, -17.41565704345703], [-0.927433431148529, -0.1923844814300537, 0.32071083784103394, 7.263132572174072], [1.4901161193847656e-08, 0.8575425148010254, 0.5144129991531372, 12.850896835327148], [0.0, 0.0, 0.0, 1.0]], 'lens_mm': 68.0, 'cache': '//..\\03_cache\\B'}
+OPTIX | NVIDIA GeForce RTX 5080 Laptop GPU {'samples': 96, 'resolution': 1920, 'depth': '16'}
+Replay 64 233354 0.8313726186752319 mesh True density True
+Blender 4.2.23 LTS (hash d0cbe84903e8 built 2026-07-21 01:34:46)
+Read blend: "PACKAGE\01_project\B_North_Channel.blend"
+Saved: 'BAKE\control\jetty_0064.part.png'
+Time: 00:05.45 (Saving: 00:00.93)
+
+FRAME {"side": "B", "f": 64, "width": 1920, "height": 1080, "sec": 5.84, "size": 11332763, "vertices": 233354, "particles": {"FLIP": 275484, "SPRAY": 3131, "BUBBLE": 152928, "FOAM": 27264}}
+Replay 112 233548 0.7411764860153198 mesh True density True
+Saved: 'BAKE\control\jetty_0112.part.png'
+Time: 00:04.27 (Saving: 00:00.74)
+
+FRAME {"side": "B", "f": 112, "width": 1920, "height": 1080, "sec": 4.682, "size": 10982922, "vertices": 233548, "particles": {"FLIP": 256504, "SPRAY": 3566, "BUBBLE": 271437, "FOAM": 55818}}
+Replay 144 246082 0.7803922295570374 mesh True density True
+Saved: 'BAKE\control\jetty_0144.part.png'
+Time: 00:04.68 (Saving: 00:00.77)
+
+FRAME {"side": "B", "f": 144, "width": 1920, "height": 1080, "sec": 5.139, "size": 10692735, "vertices": 246082, "particles": {"FLIP": 265664, "SPRAY": 3505, "BUBBLE": 363479, "FOAM": 69639}}
+Replay 146 246830 0.7647059559822083 mesh True density True
+Saved: 'BAKE\control\jetty_0146.part.png'
+Time: 00:05.27 (Saving: 00:00.73)
+
+FRAME {"side": "B", "f": 146, "width": 1920, "height": 1080, "sec": 5.728, "size": 10722449, "vertices": 246830, "particles": {"FLIP": 266342, "SPRAY": 3959, "BUBBLE": 367565, "FOAM": 71178}}
+Replay 157 249798 0.7764707207679749 mesh True density True
+Saved: 'BAKE\control\jetty_0157.part.png'
+Time: 00:05.98 (Saving: 00:00.83)
+
+FRAME {"side": "B", "f": 157, "width": 1920, "height": 1080, "sec": 6.485, "size": 10682951, "vertices": 249798, "particles": {"FLIP": 271368, "SPRAY": 4544, "BUBBLE": 391477, "FOAM": 80503}}
+Replay 185 253122 0.7882353067398071 mesh True density True
+Saved: 'BAKE\control\jetty_0185.part.png'
+Time: 00:08.66 (Saving: 00:00.83)
+
+FRAME {"side": "B", "f": 185, "width": 1920, "height": 1080, "sec": 9.171, "size": 10712589, "vertices": 253122, "particles": {"FLIP": 279367, "SPRAY": 6017, "BUBBLE": 451256, "FOAM": 98136}}
+Replay 200 253528 0.8274510502815247 mesh True density True
+Saved: 'BAKE\control\jetty_0200.part.png'
+Time: 00:08.06 (Saving: 00:00.81)
+
+FRAME {"side": "B", "f": 200, "width": 1920, "height": 1080, "sec": 8.583, "size": 10701473, "vertices": 253528, "particles": {"FLIP": 281260, "SPRAY": 7516, "BUBBLE": 482207, "FOAM": 115253}}
+Replay 224 254512 0.8627451658248901 mesh True density True
+Saved: 'BAKE\control\jetty_0224.part.png'
+Time: 00:07.02 (Saving: 00:00.83)
+
+FRAME {"side": "B", "f": 224, "width": 1920, "height": 1080, "sec": 7.584, "size": 10878622, "vertices": 254512, "particles": {"FLIP": 278806, "SPRAY": 9535, "BUBBLE": 551672, "FOAM": 151738}}
+Replay 264 254464 0.8784314393997192 mesh True density True
+Saved: 'BAKE\control\jetty_0264.part.png'
+Time: 00:07.12 (Saving: 00:00.80)
+
+FRAME {"side": "B", "f": 264, "width": 1920, "height": 1080, "sec": 7.74, "size": 10956363, "vertices": 254464, "particles": {"FLIP": 273731, "SPRAY": 11115, "BUBBLE": 623250, "FOAM": 200208}}
+Replay 280 254640 0.8784314393997192 mesh True density True
+Saved: 'BAKE\control\jetty_0280.part.png'
+Time: 00:06.44 (Saving: 00:00.80)
+
+FRAME {"side": "B", "f": 280, "width": 1920, "height": 1080, "sec": 7.055, "size": 11028745, "vertices": 254640, "particles": {"FLIP": 273589, "SPRAY": 10993, "BUBBLE": 653743, "FOAM": 218462}}
+Replay 296 252912 0.8862745761871338 mesh True density True
+Saved: 'BAKE\control\jetty_0296.part.png'
+Time: 00:05.38 (Saving: 00:00.76)
+
+FRAME {"side": "B", "f": 296, "width": 1920, "height": 1080, "sec": 5.972, "size": 11016914, "vertices": 252912, "particles": {"FLIP": 269731, "SPRAY": 10830, "BUBBLE": 680384, "FOAM": 236096}}
+Replay 312 251394 0.8862745761871338 mesh True density True
+Saved: 'BAKE\control\jetty_0312.part.png'
+Time: 00:04.62 (Saving: 00:00.76)
+
+FRAME {"side": "B", "f": 312, "width": 1920, "height": 1080, "sec": 5.232, "size": 11086422, "vertices": 251394, "particles": {"FLIP": 268681, "SPRAY": 12663, "BUBBLE": 733947, "FOAM": 249513}}
+Replay 352 258892 0.9137254953384399 mesh True density True
+Saved: 'BAKE\control\jetty_0352.part.png'
+Time: 00:05.93 (Saving: 00:00.87)
+
+FRAME {"side": "B", "f": 352, "width": 1920, "height": 1080, "sec": 6.663, "size": 11138678, "vertices": 258892, "particles": {"FLIP": 277642, "SPRAY": 10825, "BUBBLE": 842558, "FOAM": 300941}}
+Replay 380 264238 0.9254902601242065 mesh True density True
+Saved: 'BAKE\control\jetty_0380.part.png'
+Time: 00:07.22 (Saving: 00:00.81)
+
+FRAME {"side": "B", "f": 380, "width": 1920, "height": 1080, "sec": 7.912, "size": 11137223, "vertices": 264238, "particles": {"FLIP": 280864, "SPRAY": 13766, "BUBBLE": 884254, "FOAM": 320108}}
+Replay 384 264892 0.929411768913269 mesh True density True
+Saved: 'BAKE\control\jetty_0384.part.png'
+Time: 00:05.51 (Saving: 00:00.78)
+
+FRAME {"side": "B", "f": 384, "width": 1920, "height": 1080, "sec": 6.66, "size": 11130664, "vertices": 264892, "particles": {"FLIP": 281194, "SPRAY": 14218, "BUBBLE": 886514, "FOAM": 323602}}
+
+Blender quit

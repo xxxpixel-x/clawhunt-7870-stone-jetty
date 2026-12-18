@@ -1,0 +1,70 @@
+{
+  "first": 1,
+  "last": 384,
+  "PNG": "1920 x 1080 RGB16 (CRC checked)",
+  "frame_changes": {
+    "min": 0.26277971267700195,
+    "max": 6.154658794403076,
+    "largest_change_into_frame": 219
+  },
+  "07_output/North_Channel.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "16.000000",
+    "nb_frames": "384",
+    "nb_read_frames": "384",
+    "bit_rate": "70897876",
+    "thumbnail_rgb_mae_mean": 1.5730781555175781,
+    "thumbnail_rgb_mae_max": 1.6695119142532349,
+    "max_error_frame": 249
+  },
+  "08_preview/Preview.mp4": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "16.000000",
+    "nb_frames": "384",
+    "nb_read_frames": "384",
+    "bit_rate": "1864172",
+    "thumbnail_rgb_mae_mean": 2.8452136516571045,
+    "thumbnail_rgb_mae_max": 3.696244955062866,
+    "max_error_frame": 207
+  },
+  "AB_0136_0163.mp4": {
+    "avg_frame_rate": "24/1",
+    "nb_read_frames": "28"
+  },
+  "AB_0280_0312.mp4": {
+    "avg_frame_rate": "24/1",
+    "nb_read_frames": "33"
+  },
+  "AB_0374_0384.mp4": {
+    "avg_frame_rate": "24/1",
+    "nb_read_frames": "11"
+  },
+  "AB_Continuous.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 672,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "16.000000",
+    "nb_frames": "384",
+    "nb_read_frames": "384",
+    "bit_rate": "31222910"
+  }
+}

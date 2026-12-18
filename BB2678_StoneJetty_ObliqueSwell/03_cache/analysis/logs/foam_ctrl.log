@@ -1,0 +1,17 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Project A_North_Channel.blend {'engine': 'CYCLES', 'spp': 96, 'scale': 3, 'objects': 348, 'camera': [[-0.3739882707595825, 0.4770839214324951, -0.7953135371208191, -17.41565704345703], [-0.927433431148529, -0.1923844814300537, 0.32071083784103394, 7.263132572174072], [1.4901161193847656e-08, 0.8575425148010254, 0.5144129991531372, 12.850896835327148], [0.0, 0.0, 0.0, 1.0]], 'lens_mm': 68.0, 'cache': '//..\\03_cache\\A'}
+OPTIX | NVIDIA GeForce RTX 5080 Laptop GPU {'samples': 96, 'resolution': 1920, 'depth': '16'}
+Replay 280 264782 0.8823530077934265 mesh True density True
+Blender 4.2.23 LTS (hash d0cbe84903e8 built 2026-07-21 01:34:46)
+Read blend: "PACKAGE\01_project\A_North_Channel.blend"
+Saved: 'BAKE\foam_control\jetty_0280.part.png'
+Time: 00:08.72 (Saving: 00:00.98)
+
+FRAME {"side": "A", "f": 280, "width": 1920, "height": 1080, "sec": 9.7, "size": 10653186, "vertices": 264782, "particles": {"FLIP": 266984, "SPRAY": 14650, "BUBBLE": 635344, "FOAM": 187935}}
+Replay 312 261604 0.9098039269447327 mesh True density True
+Saved: 'BAKE\foam_control\jetty_0312.part.png'
+Time: 00:05.94 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 312, "width": 1920, "height": 1080, "sec": 6.66, "size": 10695599, "vertices": 261604, "particles": {"FLIP": 264832, "SPRAY": 14700, "BUBBLE": 700407, "FOAM": 219525}}
+
+Blender quit

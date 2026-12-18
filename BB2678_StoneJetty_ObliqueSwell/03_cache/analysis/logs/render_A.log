@@ -1,0 +1,1927 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Project A_North_Channel.blend {'engine': 'CYCLES', 'spp': 96, 'scale': 3, 'objects': 348, 'camera': [[-0.3739882707595825, 0.4770839214324951, -0.7953135371208191, -17.41565704345703], [-0.927433431148529, -0.1923844814300537, 0.32071083784103394, 7.263132572174072], [1.4901161193847656e-08, 0.8575425148010254, 0.5144129991531372, 12.850896835327148], [0.0, 0.0, 0.0, 1.0]], 'lens_mm': 68.0, 'cache': '//..\\03_cache\\A'}
+OPTIX | NVIDIA GeForce RTX 5080 Laptop GPU {'samples': 96, 'resolution': 1920, 'depth': '16'}
+Replay 146 251442 0.7803922295570374 mesh True density True
+Blender 4.2.23 LTS (hash d0cbe84903e8 built 2026-07-21 01:34:46)
+Read blend: "PACKAGE\01_project\A_North_Channel.blend"
+Saved: 'PACKAGE\04_render\shot_01\jetty_0146.part.png'
+Time: 00:09.98 (Saving: 00:00.96)
+
+FRAME {"side": "A", "f": 146, "width": 1920, "height": 1080, "sec": 10.449, "size": 10841430, "vertices": 251442, "particles": {"FLIP": 273328, "SPRAY": 4387, "BUBBLE": 356119, "FOAM": 64462}}
+Replay 200 261810 0.8588235974311829 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0200.part.png'
+Time: 00:04.09 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 200, "width": 1920, "height": 1080, "sec": 4.716, "size": 10849963, "vertices": 261810, "particles": {"FLIP": 282011, "SPRAY": 8179, "BUBBLE": 448924, "FOAM": 108363}}
+Replay 296 262342 0.8941177129745483 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0296.part.png'
+Time: 00:04.22 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 296, "width": 1920, "height": 1080, "sec": 4.826, "size": 10936434, "vertices": 262342, "particles": {"FLIP": 265456, "SPRAY": 13975, "BUBBLE": 655625, "FOAM": 209842}}
+Replay 384 267184 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0384.part.png'
+Time: 00:07.45 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 384, "width": 1920, "height": 1080, "sec": 8.621, "size": 10993924, "vertices": 267184, "particles": {"FLIP": 279267, "SPRAY": 10262, "BUBBLE": 810241, "FOAM": 305493}}
+Replay 64 234514 0.8352941274642944 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0064.part.png'
+Time: 00:03.88 (Saving: 00:00.90)
+
+FRAME {"side": "A", "f": 64, "width": 1920, "height": 1080, "sec": 4.33, "size": 11121456, "vertices": 234514, "particles": {"FLIP": 275186, "SPRAY": 3162, "BUBBLE": 152975, "FOAM": 27720}}
+Replay 1 232840 0.0 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0001.part.png'
+Time: 00:03.05 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 1, "width": 1920, "height": 1080, "sec": 3.351, "size": 11183836, "vertices": 232840, "particles": {"FLIP": 219964, "SPRAY": 0, "BUBBLE": 0, "FOAM": 0}}
+Replay 192 261330 0.8431373238563538 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0192.part.png'
+Time: 00:04.02 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 192, "width": 1920, "height": 1080, "sec": 4.525, "size": 10835654, "vertices": 261330, "particles": {"FLIP": 281410, "SPRAY": 7528, "BUBBLE": 429047, "FOAM": 100590}}
+Replay 280 264782 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0280.part.png'
+Time: 00:03.69 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 280, "width": 1920, "height": 1080, "sec": 4.311, "size": 10956016, "vertices": 264782, "particles": {"FLIP": 266984, "SPRAY": 14650, "BUBBLE": 635344, "FOAM": 187935}}
+Replay 312 261604 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0312.part.png'
+Time: 00:04.64 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 312, "width": 1920, "height": 1080, "sec": 5.285, "size": 10983891, "vertices": 261604, "particles": {"FLIP": 264832, "SPRAY": 14700, "BUBBLE": 700407, "FOAM": 219525}}
+Replay 112 237584 0.7529412508010864 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0112.part.png'
+Time: 00:04.35 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 112, "width": 1920, "height": 1080, "sec": 4.816, "size": 10964183, "vertices": 237584, "particles": {"FLIP": 261900, "SPRAY": 3928, "BUBBLE": 273087, "FOAM": 52651}}
+Replay 144 250678 0.7647059559822083 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0144.part.png'
+Time: 00:04.95 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 144, "width": 1920, "height": 1080, "sec": 5.443, "size": 10830285, "vertices": 250678, "particles": {"FLIP": 272521, "SPRAY": 4289, "BUBBLE": 350993, "FOAM": 65153}}
+Replay 157 255092 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0157.part.png'
+Time: 00:05.65 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 157, "width": 1920, "height": 1080, "sec": 6.226, "size": 10785630, "vertices": 255092, "particles": {"FLIP": 276895, "SPRAY": 5302, "BUBBLE": 374167, "FOAM": 69905}}
+Replay 185 260836 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0185.part.png'
+Time: 00:06.35 (Saving: 00:00.87)
+
+FRAME {"side": "A", "f": 185, "width": 1920, "height": 1080, "sec": 6.908, "size": 10820377, "vertices": 260836, "particles": {"FLIP": 281086, "SPRAY": 6894, "BUBBLE": 418492, "FOAM": 90493}}
+Replay 224 262486 0.8313726186752319 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0224.part.png'
+Time: 00:09.09 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 224, "width": 1920, "height": 1080, "sec": 9.682, "size": 10936741, "vertices": 262486, "particles": {"FLIP": 277822, "SPRAY": 10063, "BUBBLE": 530372, "FOAM": 125866}}
+Replay 264 264722 0.8784314393997192 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0264.part.png'
+Time: 00:08.12 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 264, "width": 1920, "height": 1080, "sec": 8.756, "size": 10959172, "vertices": 264722, "particles": {"FLIP": 267168, "SPRAY": 13085, "BUBBLE": 602206, "FOAM": 175928}}
+Replay 352 264044 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0352.part.png'
+Time: 00:06.90 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 352, "width": 1920, "height": 1080, "sec": 7.663, "size": 11004288, "vertices": 264044, "particles": {"FLIP": 274377, "SPRAY": 10279, "BUBBLE": 790538, "FOAM": 261738}}
+Replay 380 266918 0.921568751335144 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0380.part.png'
+Time: 00:06.89 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 380, "width": 1920, "height": 1080, "sec": 7.667, "size": 11003376, "vertices": 266918, "particles": {"FLIP": 278705, "SPRAY": 10171, "BUBBLE": 808159, "FOAM": 301968}}
+Replay 2 245596 0.0 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0002.part.png'
+Time: 00:05.94 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 2, "width": 1920, "height": 1080, "sec": 6.311, "size": 11184653, "vertices": 245596, "particles": {"FLIP": 237006, "SPRAY": 0, "BUBBLE": 0, "FOAM": 0}}
+Replay 3 245034 0.18039216101169586 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0003.part.png'
+Time: 00:04.98 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 3, "width": 1920, "height": 1080, "sec": 5.35, "size": 11177294, "vertices": 245034, "particles": {"FLIP": 263179, "SPRAY": 68, "BUBBLE": 1390, "FOAM": 608}}
+Replay 4 243678 0.20392157137393951 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0004.part.png'
+Time: 00:03.82 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 4, "width": 1920, "height": 1080, "sec": 4.185, "size": 11181774, "vertices": 243678, "particles": {"FLIP": 273274, "SPRAY": 274, "BUBBLE": 2555, "FOAM": 1190}}
+Replay 5 243604 0.2862745225429535 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0005.part.png'
+Time: 00:03.52 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 5, "width": 1920, "height": 1080, "sec": 3.902, "size": 11180071, "vertices": 243604, "particles": {"FLIP": 283591, "SPRAY": 212, "BUBBLE": 4601, "FOAM": 1573}}
+Replay 6 243908 0.30588236451148987 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0006.part.png'
+Time: 00:04.99 (Saving: 00:00.79)
+
+FRAME {"side": "A", "f": 6, "width": 1920, "height": 1080, "sec": 5.375, "size": 11181045, "vertices": 243908, "particles": {"FLIP": 292465, "SPRAY": 480, "BUBBLE": 5784, "FOAM": 2558}}
+Replay 7 243942 0.3450980484485626 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0007.part.png'
+Time: 00:06.88 (Saving: 00:00.79)
+
+FRAME {"side": "A", "f": 7, "width": 1920, "height": 1080, "sec": 7.255, "size": 11182405, "vertices": 243942, "particles": {"FLIP": 295816, "SPRAY": 879, "BUBBLE": 7125, "FOAM": 3207}}
+Replay 8 242486 0.36862748861312866 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0008.part.png'
+Time: 00:04.96 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 8, "width": 1920, "height": 1080, "sec": 5.372, "size": 11181460, "vertices": 242486, "particles": {"FLIP": 296367, "SPRAY": 1443, "BUBBLE": 8036, "FOAM": 4035}}
+Replay 9 242088 0.3764706254005432 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0009.part.png'
+Time: 00:03.26 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 9, "width": 1920, "height": 1080, "sec": 3.647, "size": 11172488, "vertices": 242088, "particles": {"FLIP": 299645, "SPRAY": 682, "BUBBLE": 11706, "FOAM": 4210}}
+Replay 10 241470 0.4117647409439087 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0010.part.png'
+Time: 00:04.02 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 10, "width": 1920, "height": 1080, "sec": 4.412, "size": 11157056, "vertices": 241470, "particles": {"FLIP": 306607, "SPRAY": 1010, "BUBBLE": 12790, "FOAM": 5254}}
+Replay 11 242908 0.4431372880935669 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0011.part.png'
+Time: 00:04.32 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 11, "width": 1920, "height": 1080, "sec": 4.76, "size": 11127486, "vertices": 242908, "particles": {"FLIP": 313167, "SPRAY": 1728, "BUBBLE": 14248, "FOAM": 5506}}
+Replay 12 243232 0.46274513006210327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0012.part.png'
+Time: 00:05.03 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 12, "width": 1920, "height": 1080, "sec": 5.469, "size": 11101198, "vertices": 243232, "particles": {"FLIP": 320818, "SPRAY": 2634, "BUBBLE": 15121, "FOAM": 6057}}
+Replay 13 242014 0.4431372880935669 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0013.part.png'
+Time: 00:05.35 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 13, "width": 1920, "height": 1080, "sec": 5.76, "size": 11088218, "vertices": 242014, "particles": {"FLIP": 324206, "SPRAY": 2907, "BUBBLE": 17530, "FOAM": 6001}}
+Replay 14 240282 0.48235297203063965 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0014.part.png'
+Time: 00:05.30 (Saving: 00:00.89)
+
+FRAME {"side": "A", "f": 14, "width": 1920, "height": 1080, "sec": 5.688, "size": 11090063, "vertices": 240282, "particles": {"FLIP": 330855, "SPRAY": 1129, "BUBBLE": 20807, "FOAM": 7214}}
+Replay 15 240134 0.5137255191802979 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0015.part.png'
+Time: 00:05.51 (Saving: 00:00.89)
+
+FRAME {"side": "A", "f": 15, "width": 1920, "height": 1080, "sec": 5.88, "size": 11096035, "vertices": 240134, "particles": {"FLIP": 337088, "SPRAY": 1899, "BUBBLE": 21879, "FOAM": 8323}}
+Replay 16 238350 0.5215686559677124 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0016.part.png'
+Time: 00:05.77 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 16, "width": 1920, "height": 1080, "sec": 6.159, "size": 11120825, "vertices": 238350, "particles": {"FLIP": 339850, "SPRAY": 3010, "BUBBLE": 23946, "FOAM": 8216}}
+Replay 17 238506 0.529411792755127 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0017.part.png'
+Time: 00:05.72 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 17, "width": 1920, "height": 1080, "sec": 6.085, "size": 11146743, "vertices": 238506, "particles": {"FLIP": 349298, "SPRAY": 4431, "BUBBLE": 25591, "FOAM": 8602}}
+Replay 18 238708 0.5568627715110779 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0018.part.png'
+Time: 00:05.67 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 18, "width": 1920, "height": 1080, "sec": 6.054, "size": 11162276, "vertices": 238708, "particles": {"FLIP": 354968, "SPRAY": 1999, "BUBBLE": 31695, "FOAM": 8644}}
+Replay 19 238212 0.5607843399047852 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0019.part.png'
+Time: 00:05.65 (Saving: 00:00.89)
+
+FRAME {"side": "A", "f": 19, "width": 1920, "height": 1080, "sec": 6.047, "size": 11172127, "vertices": 238212, "particles": {"FLIP": 360059, "SPRAY": 1799, "BUBBLE": 35895, "FOAM": 8139}}
+Replay 20 239078 0.5607843399047852 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0020.part.png'
+Time: 00:05.78 (Saving: 00:00.89)
+
+FRAME {"side": "A", "f": 20, "width": 1920, "height": 1080, "sec": 6.161, "size": 11171466, "vertices": 239078, "particles": {"FLIP": 371939, "SPRAY": 2842, "BUBBLE": 37492, "FOAM": 9067}}
+Replay 21 238508 0.5647059082984924 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0021.part.png'
+Time: 00:05.82 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 21, "width": 1920, "height": 1080, "sec": 6.235, "size": 11157716, "vertices": 238508, "particles": {"FLIP": 336076, "SPRAY": 4056, "BUBBLE": 41509, "FOAM": 7639}}
+Replay 22 236344 0.5960784554481506 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0022.part.png'
+Time: 00:05.98 (Saving: 00:00.91)
+
+FRAME {"side": "A", "f": 22, "width": 1920, "height": 1080, "sec": 6.351, "size": 11102586, "vertices": 236344, "particles": {"FLIP": 344875, "SPRAY": 3164, "BUBBLE": 46191, "FOAM": 7881}}
+Replay 23 237210 0.6235294342041016 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0023.part.png'
+Time: 00:06.01 (Saving: 00:00.93)
+
+FRAME {"side": "A", "f": 23, "width": 1920, "height": 1080, "sec": 6.349, "size": 11105567, "vertices": 237210, "particles": {"FLIP": 354087, "SPRAY": 2030, "BUBBLE": 48993, "FOAM": 10224}}
+Replay 24 237388 0.6078431606292725 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0024.part.png'
+Time: 00:06.08 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 24, "width": 1920, "height": 1080, "sec": 6.427, "size": 11146516, "vertices": 237388, "particles": {"FLIP": 361763, "SPRAY": 3535, "BUBBLE": 50462, "FOAM": 11285}}
+Replay 25 235754 0.6235294342041016 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0025.part.png'
+Time: 00:06.13 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 25, "width": 1920, "height": 1080, "sec": 6.515, "size": 11176365, "vertices": 235754, "particles": {"FLIP": 374688, "SPRAY": 4743, "BUBBLE": 55354, "FOAM": 9223}}
+Replay 26 235786 0.6313725709915161 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0026.part.png'
+Time: 00:06.07 (Saving: 00:00.87)
+
+FRAME {"side": "A", "f": 26, "width": 1920, "height": 1080, "sec": 6.424, "size": 11191925, "vertices": 235786, "particles": {"FLIP": 337761, "SPRAY": 5123, "BUBBLE": 58316, "FOAM": 9687}}
+Replay 27 236112 0.6431372761726379 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0027.part.png'
+Time: 00:05.98 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 27, "width": 1920, "height": 1080, "sec": 6.365, "size": 11177313, "vertices": 236112, "particles": {"FLIP": 347021, "SPRAY": 4609, "BUBBLE": 61858, "FOAM": 10806}}
+Replay 28 235898 0.6352941393852234 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0028.part.png'
+Time: 00:05.98 (Saving: 00:00.87)
+
+FRAME {"side": "A", "f": 28, "width": 1920, "height": 1080, "sec": 6.369, "size": 11154326, "vertices": 235898, "particles": {"FLIP": 353621, "SPRAY": 5316, "BUBBLE": 63425, "FOAM": 12322}}
+Replay 29 234406 0.6274510025978088 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0029.part.png'
+Time: 00:06.03 (Saving: 00:00.87)
+
+FRAME {"side": "A", "f": 29, "width": 1920, "height": 1080, "sec": 6.386, "size": 11103744, "vertices": 234406, "particles": {"FLIP": 325838, "SPRAY": 7240, "BUBBLE": 66941, "FOAM": 10710}}
+Replay 30 233578 0.6705882549285889 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0030.part.png'
+Time: 00:06.09 (Saving: 00:00.90)
+
+FRAME {"side": "A", "f": 30, "width": 1920, "height": 1080, "sec": 6.486, "size": 11121641, "vertices": 233578, "particles": {"FLIP": 335195, "SPRAY": 5827, "BUBBLE": 72184, "FOAM": 10886}}
+Replay 31 234498 0.6941176652908325 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0031.part.png'
+Time: 00:06.00 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 31, "width": 1920, "height": 1080, "sec": 6.384, "size": 11164155, "vertices": 234498, "particles": {"FLIP": 339251, "SPRAY": 5955, "BUBBLE": 74920, "FOAM": 12109}}
+Replay 32 234620 0.6666666865348816 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0032.part.png'
+Time: 00:05.95 (Saving: 00:00.91)
+
+FRAME {"side": "A", "f": 32, "width": 1920, "height": 1080, "sec": 6.352, "size": 11181290, "vertices": 234620, "particles": {"FLIP": 337159, "SPRAY": 6399, "BUBBLE": 78245, "FOAM": 12082}}
+Replay 33 232462 0.6666666865348816 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0033.part.png'
+Time: 00:06.08 (Saving: 00:00.90)
+
+FRAME {"side": "A", "f": 33, "width": 1920, "height": 1080, "sec": 6.46, "size": 11166587, "vertices": 232462, "particles": {"FLIP": 311706, "SPRAY": 8898, "BUBBLE": 79564, "FOAM": 12009}}
+Replay 34 233130 0.7019608020782471 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0034.part.png'
+Time: 00:06.44 (Saving: 00:00.97)
+
+FRAME {"side": "A", "f": 34, "width": 1920, "height": 1080, "sec": 6.887, "size": 11110290, "vertices": 233130, "particles": {"FLIP": 315428, "SPRAY": 9081, "BUBBLE": 83535, "FOAM": 11756}}
+Replay 35 233744 0.7490196228027344 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0035.part.png'
+Time: 00:06.46 (Saving: 00:00.93)
+
+FRAME {"side": "A", "f": 35, "width": 1920, "height": 1080, "sec": 6.867, "size": 11100494, "vertices": 233744, "particles": {"FLIP": 314458, "SPRAY": 6958, "BUBBLE": 88452, "FOAM": 13045}}
+Replay 36 230486 0.6941176652908325 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0036.part.png'
+Time: 00:06.44 (Saving: 00:01.00)
+
+FRAME {"side": "A", "f": 36, "width": 1920, "height": 1080, "sec": 6.839, "size": 11173955, "vertices": 230486, "particles": {"FLIP": 295220, "SPRAY": 6974, "BUBBLE": 92902, "FOAM": 12569}}
+Replay 37 233322 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0037.part.png'
+Time: 00:06.27 (Saving: 00:00.99)
+
+FRAME {"side": "A", "f": 37, "width": 1920, "height": 1080, "sec": 6.671, "size": 11183538, "vertices": 233322, "particles": {"FLIP": 298172, "SPRAY": 3200, "BUBBLE": 98018, "FOAM": 14626}}
+Replay 38 230908 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0038.part.png'
+Time: 00:06.15 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 38, "width": 1920, "height": 1080, "sec": 6.565, "size": 11181404, "vertices": 230908, "particles": {"FLIP": 298402, "SPRAY": 3401, "BUBBLE": 101177, "FOAM": 14032}}
+Replay 39 229048 0.7372549772262573 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0039.part.png'
+Time: 00:05.98 (Saving: 00:00.95)
+
+FRAME {"side": "A", "f": 39, "width": 1920, "height": 1080, "sec": 6.425, "size": 11126743, "vertices": 229048, "particles": {"FLIP": 286839, "SPRAY": 4288, "BUBBLE": 105178, "FOAM": 12850}}
+Replay 40 231758 0.7843137979507446 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0040.part.png'
+Time: 00:05.98 (Saving: 00:00.97)
+
+FRAME {"side": "A", "f": 40, "width": 1920, "height": 1080, "sec": 6.432, "size": 11145103, "vertices": 231758, "particles": {"FLIP": 291522, "SPRAY": 2557, "BUBBLE": 110576, "FOAM": 12518}}
+Replay 41 230424 0.7960785627365112 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0041.part.png'
+Time: 00:06.12 (Saving: 00:01.04)
+
+FRAME {"side": "A", "f": 41, "width": 1920, "height": 1080, "sec": 6.575, "size": 11183836, "vertices": 230424, "particles": {"FLIP": 292742, "SPRAY": 3122, "BUBBLE": 110440, "FOAM": 14980}}
+Replay 42 231884 0.7450979948043823 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0042.part.png'
+Time: 00:06.02 (Saving: 00:00.94)
+
+FRAME {"side": "A", "f": 42, "width": 1920, "height": 1080, "sec": 6.486, "size": 11180778, "vertices": 231884, "particles": {"FLIP": 291596, "SPRAY": 3695, "BUBBLE": 115533, "FOAM": 12411}}
+Replay 43 230670 0.803921639919281 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0043.part.png'
+Time: 00:05.85 (Saving: 00:00.90)
+
+FRAME {"side": "A", "f": 43, "width": 1920, "height": 1080, "sec": 6.301, "size": 11114886, "vertices": 230670, "particles": {"FLIP": 285274, "SPRAY": 2397, "BUBBLE": 118623, "FOAM": 13588}}
+Replay 44 232058 0.8000000715255737 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0044.part.png'
+Time: 00:05.83 (Saving: 00:01.02)
+
+FRAME {"side": "A", "f": 44, "width": 1920, "height": 1080, "sec": 6.328, "size": 11153039, "vertices": 232058, "particles": {"FLIP": 288863, "SPRAY": 3570, "BUBBLE": 118216, "FOAM": 15549}}
+Replay 45 232810 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0045.part.png'
+Time: 00:05.64 (Saving: 00:00.99)
+
+FRAME {"side": "A", "f": 45, "width": 1920, "height": 1080, "sec": 6.131, "size": 11198673, "vertices": 232810, "particles": {"FLIP": 289355, "SPRAY": 3511, "BUBBLE": 124632, "FOAM": 12539}}
+Replay 46 230160 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0046.part.png'
+Time: 00:05.43 (Saving: 00:01.05)
+
+FRAME {"side": "A", "f": 46, "width": 1920, "height": 1080, "sec": 6.014, "size": 11180075, "vertices": 230160, "particles": {"FLIP": 277817, "SPRAY": 3044, "BUBBLE": 125343, "FOAM": 14576}}
+Replay 47 232784 0.803921639919281 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0047.part.png'
+Time: 00:05.44 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 47, "width": 1920, "height": 1080, "sec": 5.962, "size": 11107952, "vertices": 232784, "particles": {"FLIP": 281566, "SPRAY": 3022, "BUBBLE": 126216, "FOAM": 16478}}
+Replay 48 233202 0.7960785627365112 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0048.part.png'
+Time: 00:05.57 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 48, "width": 1920, "height": 1080, "sec": 6.092, "size": 11139195, "vertices": 233202, "particles": {"FLIP": 283648, "SPRAY": 3033, "BUBBLE": 130695, "FOAM": 14789}}
+Replay 49 231522 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0049.part.png'
+Time: 00:05.57 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 49, "width": 1920, "height": 1080, "sec": 6.05, "size": 11171517, "vertices": 231522, "particles": {"FLIP": 282786, "SPRAY": 3060, "BUBBLE": 129923, "FOAM": 18065}}
+Replay 50 232406 0.8156862854957581 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0050.part.png'
+Time: 00:05.53 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 50, "width": 1920, "height": 1080, "sec": 5.98, "size": 11146905, "vertices": 232406, "particles": {"FLIP": 281887, "SPRAY": 2977, "BUBBLE": 134421, "FOAM": 16572}}
+Replay 51 230812 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0051.part.png'
+Time: 00:05.56 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 51, "width": 1920, "height": 1080, "sec": 6.037, "size": 11088775, "vertices": 230812, "particles": {"FLIP": 274946, "SPRAY": 2873, "BUBBLE": 136930, "FOAM": 16470}}
+Replay 52 231820 0.8392157554626465 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0052.part.png'
+Time: 00:05.56 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 52, "width": 1920, "height": 1080, "sec": 6.053, "size": 11159104, "vertices": 231820, "particles": {"FLIP": 276509, "SPRAY": 3113, "BUBBLE": 136036, "FOAM": 19667}}
+Replay 53 233764 0.8156862854957581 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0053.part.png'
+Time: 00:05.73 (Saving: 00:00.87)
+
+FRAME {"side": "A", "f": 53, "width": 1920, "height": 1080, "sec": 6.198, "size": 11169673, "vertices": 233764, "particles": {"FLIP": 278664, "SPRAY": 2653, "BUBBLE": 139390, "FOAM": 19494}}
+Replay 54 234518 0.8392157554626465 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0054.part.png'
+Time: 00:05.60 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 54, "width": 1920, "height": 1080, "sec": 6.083, "size": 11109972, "vertices": 234518, "particles": {"FLIP": 279908, "SPRAY": 2575, "BUBBLE": 142745, "FOAM": 18352}}
+Replay 55 233406 0.8313726186752319 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0055.part.png'
+Time: 00:05.48 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 55, "width": 1920, "height": 1080, "sec": 5.936, "size": 11132704, "vertices": 233406, "particles": {"FLIP": 279067, "SPRAY": 3201, "BUBBLE": 141945, "FOAM": 20773}}
+Replay 56 233166 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0056.part.png'
+Time: 00:05.53 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 56, "width": 1920, "height": 1080, "sec": 6.012, "size": 11158899, "vertices": 233166, "particles": {"FLIP": 278753, "SPRAY": 2230, "BUBBLE": 145904, "FOAM": 20170}}
+Replay 57 233670 0.8235294818878174 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0057.part.png'
+Time: 00:05.58 (Saving: 00:00.87)
+
+FRAME {"side": "A", "f": 57, "width": 1920, "height": 1080, "sec": 6.054, "size": 11115167, "vertices": 233670, "particles": {"FLIP": 278012, "SPRAY": 2523, "BUBBLE": 147238, "FOAM": 20614}}
+Replay 58 233784 0.8117647767066956 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0058.part.png'
+Time: 00:05.53 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 58, "width": 1920, "height": 1080, "sec": 6.002, "size": 11115827, "vertices": 233784, "particles": {"FLIP": 276858, "SPRAY": 2809, "BUBBLE": 149519, "FOAM": 20180}}
+Replay 59 233992 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0059.part.png'
+Time: 00:05.53 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 59, "width": 1920, "height": 1080, "sec": 5.966, "size": 11169737, "vertices": 233992, "particles": {"FLIP": 276810, "SPRAY": 2007, "BUBBLE": 151986, "FOAM": 20471}}
+Replay 60 234170 0.8156862854957581 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0060.part.png'
+Time: 00:05.50 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 60, "width": 1920, "height": 1080, "sec": 5.928, "size": 11144514, "vertices": 234170, "particles": {"FLIP": 276801, "SPRAY": 2891, "BUBBLE": 149636, "FOAM": 23583}}
+Replay 61 234342 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0061.part.png'
+Time: 00:05.55 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 61, "width": 1920, "height": 1080, "sec": 6.026, "size": 11128811, "vertices": 234342, "particles": {"FLIP": 276136, "SPRAY": 3507, "BUBBLE": 148320, "FOAM": 26333}}
+Replay 62 234116 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0062.part.png'
+Time: 00:05.54 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 62, "width": 1920, "height": 1080, "sec": 5.999, "size": 11168487, "vertices": 234116, "particles": {"FLIP": 275706, "SPRAY": 3493, "BUBBLE": 149419, "FOAM": 27143}}
+Replay 63 234192 0.8117647767066956 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0063.part.png'
+Time: 00:05.58 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 63, "width": 1920, "height": 1080, "sec": 6.013, "size": 11130224, "vertices": 234192, "particles": {"FLIP": 275469, "SPRAY": 2798, "BUBBLE": 153521, "FOAM": 25597}}
+Replay 65 235600 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0065.part.png'
+Time: 00:05.89 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 65, "width": 1920, "height": 1080, "sec": 6.272, "size": 11159593, "vertices": 235600, "particles": {"FLIP": 274863, "SPRAY": 4169, "BUBBLE": 153133, "FOAM": 28578}}
+Replay 66 236466 0.8235294818878174 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0066.part.png'
+Time: 00:05.96 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 66, "width": 1920, "height": 1080, "sec": 6.336, "size": 11106209, "vertices": 236466, "particles": {"FLIP": 274002, "SPRAY": 3163, "BUBBLE": 157718, "FOAM": 27184}}
+Replay 67 237010 0.8352941274642944 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0067.part.png'
+Time: 00:06.07 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 67, "width": 1920, "height": 1080, "sec": 6.455, "size": 11135714, "vertices": 237010, "particles": {"FLIP": 274193, "SPRAY": 3111, "BUBBLE": 159033, "FOAM": 28257}}
+Replay 68 236914 0.8235294818878174 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0068.part.png'
+Time: 00:06.18 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 68, "width": 1920, "height": 1080, "sec": 6.57, "size": 11162609, "vertices": 236914, "particles": {"FLIP": 272940, "SPRAY": 3363, "BUBBLE": 159821, "FOAM": 28889}}
+Replay 69 237442 0.8313726186752319 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0069.part.png'
+Time: 00:06.20 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 69, "width": 1920, "height": 1080, "sec": 6.576, "size": 11098785, "vertices": 237442, "particles": {"FLIP": 272607, "SPRAY": 2493, "BUBBLE": 164826, "FOAM": 27335}}
+Replay 70 237644 0.8313726186752319 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0070.part.png'
+Time: 00:06.21 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 70, "width": 1920, "height": 1080, "sec": 6.605, "size": 11165834, "vertices": 237644, "particles": {"FLIP": 271314, "SPRAY": 3025, "BUBBLE": 166167, "FOAM": 28636}}
+Replay 71 237682 0.8156862854957581 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0071.part.png'
+Time: 00:06.19 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 71, "width": 1920, "height": 1080, "sec": 6.582, "size": 11142943, "vertices": 237682, "particles": {"FLIP": 270133, "SPRAY": 2953, "BUBBLE": 168250, "FOAM": 30377}}
+Replay 72 237116 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0072.part.png'
+Time: 00:06.17 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 72, "width": 1920, "height": 1080, "sec": 6.558, "size": 11083407, "vertices": 237116, "particles": {"FLIP": 268590, "SPRAY": 2588, "BUBBLE": 173681, "FOAM": 29450}}
+Replay 73 237620 0.8235294818878174 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0073.part.png'
+Time: 00:06.18 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 73, "width": 1920, "height": 1080, "sec": 6.57, "size": 11118702, "vertices": 237620, "particles": {"FLIP": 267740, "SPRAY": 3239, "BUBBLE": 176488, "FOAM": 30622}}
+Replay 74 238012 0.8156862854957581 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0074.part.png'
+Time: 00:06.16 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 74, "width": 1920, "height": 1080, "sec": 6.548, "size": 11067149, "vertices": 238012, "particles": {"FLIP": 267205, "SPRAY": 3487, "BUBBLE": 178812, "FOAM": 32648}}
+Replay 75 239548 0.8313726186752319 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0075.part.png'
+Time: 00:06.14 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 75, "width": 1920, "height": 1080, "sec": 6.535, "size": 11086216, "vertices": 239548, "particles": {"FLIP": 267311, "SPRAY": 3468, "BUBBLE": 182764, "FOAM": 33059}}
+Replay 76 241114 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0076.part.png'
+Time: 00:06.12 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 76, "width": 1920, "height": 1080, "sec": 6.512, "size": 11090084, "vertices": 241114, "particles": {"FLIP": 266640, "SPRAY": 3928, "BUBBLE": 184390, "FOAM": 34317}}
+Replay 77 241842 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0077.part.png'
+Time: 00:06.21 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 77, "width": 1920, "height": 1080, "sec": 6.6, "size": 11028693, "vertices": 241842, "particles": {"FLIP": 266234, "SPRAY": 4654, "BUBBLE": 184958, "FOAM": 35902}}
+Replay 78 240836 0.8235294818878174 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0078.part.png'
+Time: 00:06.28 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 78, "width": 1920, "height": 1080, "sec": 6.689, "size": 11096379, "vertices": 240836, "particles": {"FLIP": 265612, "SPRAY": 4802, "BUBBLE": 189116, "FOAM": 34704}}
+Replay 79 234894 0.8352941274642944 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0079.part.png'
+Time: 00:06.24 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 79, "width": 1920, "height": 1080, "sec": 6.627, "size": 11080014, "vertices": 234894, "particles": {"FLIP": 262748, "SPRAY": 3937, "BUBBLE": 192421, "FOAM": 34132}}
+Replay 80 235258 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0080.part.png'
+Time: 00:06.23 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 80, "width": 1920, "height": 1080, "sec": 6.623, "size": 11113421, "vertices": 235258, "particles": {"FLIP": 262830, "SPRAY": 4006, "BUBBLE": 194055, "FOAM": 35130}}
+Replay 81 235282 0.8000000715255737 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0081.part.png'
+Time: 00:06.17 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 81, "width": 1920, "height": 1080, "sec": 6.558, "size": 11128571, "vertices": 235282, "particles": {"FLIP": 263059, "SPRAY": 3024, "BUBBLE": 194996, "FOAM": 37820}}
+Replay 82 236448 0.8078432083129883 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0082.part.png'
+Time: 00:06.21 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 82, "width": 1920, "height": 1080, "sec": 6.601, "size": 11074020, "vertices": 236448, "particles": {"FLIP": 263900, "SPRAY": 3296, "BUBBLE": 198170, "FOAM": 36980}}
+Replay 83 236448 0.792156994342804 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0083.part.png'
+Time: 00:06.35 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 83, "width": 1920, "height": 1080, "sec": 6.756, "size": 11131128, "vertices": 236448, "particles": {"FLIP": 263639, "SPRAY": 2912, "BUBBLE": 198580, "FOAM": 39882}}
+Replay 84 235810 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0084.part.png'
+Time: 00:06.89 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 84, "width": 1920, "height": 1080, "sec": 7.302, "size": 11082895, "vertices": 235810, "particles": {"FLIP": 263520, "SPRAY": 3226, "BUBBLE": 201522, "FOAM": 39559}}
+Replay 85 235634 0.7686275243759155 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0085.part.png'
+Time: 00:06.47 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 85, "width": 1920, "height": 1080, "sec": 6.886, "size": 11154570, "vertices": 235634, "particles": {"FLIP": 264560, "SPRAY": 3529, "BUBBLE": 206419, "FOAM": 37350}}
+Replay 86 232038 0.7647059559822083 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0086.part.png'
+Time: 00:06.15 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 86, "width": 1920, "height": 1080, "sec": 6.57, "size": 11123619, "vertices": 232038, "particles": {"FLIP": 263580, "SPRAY": 2567, "BUBBLE": 207137, "FOAM": 38871}}
+Replay 87 233026 0.7686275243759155 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0087.part.png'
+Time: 00:05.89 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 87, "width": 1920, "height": 1080, "sec": 6.287, "size": 11141157, "vertices": 233026, "particles": {"FLIP": 263709, "SPRAY": 2755, "BUBBLE": 208615, "FOAM": 39854}}
+Replay 88 231286 0.7647059559822083 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0088.part.png'
+Time: 00:05.77 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 88, "width": 1920, "height": 1080, "sec": 6.181, "size": 11150998, "vertices": 231286, "particles": {"FLIP": 263224, "SPRAY": 2816, "BUBBLE": 213260, "FOAM": 39017}}
+Replay 89 230878 0.7686275243759155 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0089.part.png'
+Time: 00:05.70 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 89, "width": 1920, "height": 1080, "sec": 6.123, "size": 11121547, "vertices": 230878, "particles": {"FLIP": 262504, "SPRAY": 2598, "BUBBLE": 219245, "FOAM": 38274}}
+Replay 90 232952 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0090.part.png'
+Time: 00:05.77 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 90, "width": 1920, "height": 1080, "sec": 6.192, "size": 11164144, "vertices": 232952, "particles": {"FLIP": 262503, "SPRAY": 2860, "BUBBLE": 220410, "FOAM": 41910}}
+Replay 91 233232 0.7843137979507446 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0091.part.png'
+Time: 00:05.86 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 91, "width": 1920, "height": 1080, "sec": 6.285, "size": 11085709, "vertices": 233232, "particles": {"FLIP": 262347, "SPRAY": 2889, "BUBBLE": 225033, "FOAM": 39940}}
+Replay 92 232150 0.7372549772262573 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0092.part.png'
+Time: 00:05.86 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 92, "width": 1920, "height": 1080, "sec": 6.292, "size": 11143228, "vertices": 232150, "particles": {"FLIP": 262649, "SPRAY": 2839, "BUBBLE": 227254, "FOAM": 40296}}
+Replay 93 231174 0.7411764860153198 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0093.part.png'
+Time: 00:05.87 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 93, "width": 1920, "height": 1080, "sec": 6.28, "size": 11063940, "vertices": 231174, "particles": {"FLIP": 261054, "SPRAY": 2618, "BUBBLE": 229188, "FOAM": 40323}}
+Replay 94 231480 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0094.part.png'
+Time: 00:05.83 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 94, "width": 1920, "height": 1080, "sec": 6.268, "size": 11139536, "vertices": 231480, "particles": {"FLIP": 261557, "SPRAY": 2785, "BUBBLE": 232636, "FOAM": 39112}}
+Replay 95 230940 0.7529412508010864 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0095.part.png'
+Time: 00:05.83 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 95, "width": 1920, "height": 1080, "sec": 6.251, "size": 11090436, "vertices": 230940, "particles": {"FLIP": 261938, "SPRAY": 2845, "BUBBLE": 235155, "FOAM": 38911}}
+Replay 96 231648 0.7686275243759155 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0096.part.png'
+Time: 00:05.81 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 96, "width": 1920, "height": 1080, "sec": 6.22, "size": 11120208, "vertices": 231648, "particles": {"FLIP": 262063, "SPRAY": 3118, "BUBBLE": 236092, "FOAM": 40516}}
+Replay 97 232752 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0097.part.png'
+Time: 00:05.78 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 97, "width": 1920, "height": 1080, "sec": 6.207, "size": 11084102, "vertices": 232752, "particles": {"FLIP": 261565, "SPRAY": 3320, "BUBBLE": 238022, "FOAM": 42608}}
+Replay 98 232844 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0098.part.png'
+Time: 00:05.76 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 98, "width": 1920, "height": 1080, "sec": 6.189, "size": 11125707, "vertices": 232844, "particles": {"FLIP": 261493, "SPRAY": 3374, "BUBBLE": 240700, "FOAM": 43856}}
+Replay 99 233602 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0099.part.png'
+Time: 00:05.81 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 99, "width": 1920, "height": 1080, "sec": 6.239, "size": 11095020, "vertices": 233602, "particles": {"FLIP": 261715, "SPRAY": 3598, "BUBBLE": 243294, "FOAM": 44208}}
+Replay 100 232458 0.7450979948043823 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0100.part.png'
+Time: 00:05.83 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 100, "width": 1920, "height": 1080, "sec": 6.256, "size": 11097040, "vertices": 232458, "particles": {"FLIP": 260763, "SPRAY": 3180, "BUBBLE": 243953, "FOAM": 45980}}
+Replay 101 232944 0.7490196228027344 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0101.part.png'
+Time: 00:05.79 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 101, "width": 1920, "height": 1080, "sec": 6.22, "size": 11077691, "vertices": 232944, "particles": {"FLIP": 260863, "SPRAY": 3128, "BUBBLE": 246804, "FOAM": 45802}}
+Replay 102 233154 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0102.part.png'
+Time: 00:05.85 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 102, "width": 1920, "height": 1080, "sec": 6.272, "size": 11046989, "vertices": 233154, "particles": {"FLIP": 260276, "SPRAY": 3474, "BUBBLE": 249047, "FOAM": 46154}}
+Replay 103 233946 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0103.part.png'
+Time: 00:05.97 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 103, "width": 1920, "height": 1080, "sec": 6.386, "size": 11064607, "vertices": 233946, "particles": {"FLIP": 259841, "SPRAY": 3666, "BUBBLE": 253617, "FOAM": 45093}}
+Replay 104 234522 0.7686275243759155 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0104.part.png'
+Time: 00:05.94 (Saving: 00:00.79)
+
+FRAME {"side": "A", "f": 104, "width": 1920, "height": 1080, "sec": 6.37, "size": 11031392, "vertices": 234522, "particles": {"FLIP": 259870, "SPRAY": 3627, "BUBBLE": 253869, "FOAM": 48231}}
+Replay 105 235194 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0105.part.png'
+Time: 00:05.99 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 105, "width": 1920, "height": 1080, "sec": 6.428, "size": 11039609, "vertices": 235194, "particles": {"FLIP": 260434, "SPRAY": 3822, "BUBBLE": 255739, "FOAM": 49258}}
+Replay 106 235698 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0106.part.png'
+Time: 00:06.04 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 106, "width": 1920, "height": 1080, "sec": 6.475, "size": 11038021, "vertices": 235698, "particles": {"FLIP": 260885, "SPRAY": 4169, "BUBBLE": 257873, "FOAM": 49489}}
+Replay 107 235964 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0107.part.png'
+Time: 00:06.07 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 107, "width": 1920, "height": 1080, "sec": 6.514, "size": 11034416, "vertices": 235964, "particles": {"FLIP": 261688, "SPRAY": 3911, "BUBBLE": 259457, "FOAM": 50854}}
+Replay 108 235536 0.7725490927696228 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0108.part.png'
+Time: 00:06.21 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 108, "width": 1920, "height": 1080, "sec": 6.635, "size": 11003596, "vertices": 235536, "particles": {"FLIP": 261220, "SPRAY": 3911, "BUBBLE": 261446, "FOAM": 50981}}
+Replay 109 236164 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0109.part.png'
+Time: 00:06.25 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 109, "width": 1920, "height": 1080, "sec": 6.687, "size": 10995269, "vertices": 236164, "particles": {"FLIP": 261011, "SPRAY": 4039, "BUBBLE": 269212, "FOAM": 47117}}
+Replay 110 236460 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0110.part.png'
+Time: 00:06.36 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 110, "width": 1920, "height": 1080, "sec": 6.785, "size": 10988213, "vertices": 236460, "particles": {"FLIP": 260961, "SPRAY": 4000, "BUBBLE": 273331, "FOAM": 46542}}
+Replay 111 236348 0.7450979948043823 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0111.part.png'
+Time: 00:06.45 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 111, "width": 1920, "height": 1080, "sec": 6.89, "size": 10957304, "vertices": 236348, "particles": {"FLIP": 261427, "SPRAY": 3610, "BUBBLE": 270636, "FOAM": 52512}}
+Replay 113 238434 0.7450979948043823 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0113.part.png'
+Time: 00:06.54 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 113, "width": 1920, "height": 1080, "sec": 6.971, "size": 10952489, "vertices": 238434, "particles": {"FLIP": 262515, "SPRAY": 4017, "BUBBLE": 272795, "FOAM": 55648}}
+Replay 114 239328 0.7490196228027344 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0114.part.png'
+Time: 00:06.50 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 114, "width": 1920, "height": 1080, "sec": 6.911, "size": 10960516, "vertices": 239328, "particles": {"FLIP": 263480, "SPRAY": 4361, "BUBBLE": 273470, "FOAM": 57297}}
+Replay 115 239284 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0115.part.png'
+Time: 00:06.53 (Saving: 00:00.79)
+
+FRAME {"side": "A", "f": 115, "width": 1920, "height": 1080, "sec": 6.977, "size": 10915405, "vertices": 239284, "particles": {"FLIP": 264028, "SPRAY": 4684, "BUBBLE": 274801, "FOAM": 58380}}
+Replay 116 238742 0.7529412508010864 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0116.part.png'
+Time: 00:06.60 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 116, "width": 1920, "height": 1080, "sec": 7.051, "size": 10938069, "vertices": 238742, "particles": {"FLIP": 263048, "SPRAY": 4667, "BUBBLE": 283518, "FOAM": 52076}}
+Replay 117 239304 0.7647059559822083 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0117.part.png'
+Time: 00:06.61 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 117, "width": 1920, "height": 1080, "sec": 7.04, "size": 10880363, "vertices": 239304, "particles": {"FLIP": 263277, "SPRAY": 3954, "BUBBLE": 289351, "FOAM": 50305}}
+Replay 118 239280 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0118.part.png'
+Time: 00:06.69 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 118, "width": 1920, "height": 1080, "sec": 7.134, "size": 10933027, "vertices": 239280, "particles": {"FLIP": 263763, "SPRAY": 3419, "BUBBLE": 292935, "FOAM": 51015}}
+Replay 119 239898 0.7529412508010864 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0119.part.png'
+Time: 00:06.70 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 119, "width": 1920, "height": 1080, "sec": 7.151, "size": 10862833, "vertices": 239898, "particles": {"FLIP": 264142, "SPRAY": 3572, "BUBBLE": 295056, "FOAM": 51499}}
+Replay 120 240424 0.7490196228027344 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0120.part.png'
+Time: 00:06.65 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 120, "width": 1920, "height": 1080, "sec": 7.095, "size": 10905383, "vertices": 240424, "particles": {"FLIP": 264488, "SPRAY": 3586, "BUBBLE": 296852, "FOAM": 52466}}
+Replay 121 240656 0.7529412508010864 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0121.part.png'
+Time: 00:06.89 (Saving: 00:00.87)
+
+FRAME {"side": "A", "f": 121, "width": 1920, "height": 1080, "sec": 7.359, "size": 10857095, "vertices": 240656, "particles": {"FLIP": 264922, "SPRAY": 3357, "BUBBLE": 289866, "FOAM": 62753}}
+Replay 122 240960 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0122.part.png'
+Time: 00:07.40 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 122, "width": 1920, "height": 1080, "sec": 7.902, "size": 10889254, "vertices": 240960, "particles": {"FLIP": 265345, "SPRAY": 3636, "BUBBLE": 291004, "FOAM": 64335}}
+Replay 123 241790 0.7490196228027344 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0123.part.png'
+Time: 00:07.28 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 123, "width": 1920, "height": 1080, "sec": 7.727, "size": 10867335, "vertices": 241790, "particles": {"FLIP": 265653, "SPRAY": 3938, "BUBBLE": 292803, "FOAM": 65151}}
+Replay 124 243244 0.7529412508010864 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0124.part.png'
+Time: 00:07.35 (Saving: 00:00.93)
+
+FRAME {"side": "A", "f": 124, "width": 1920, "height": 1080, "sec": 7.855, "size": 10888462, "vertices": 243244, "particles": {"FLIP": 266186, "SPRAY": 4294, "BUBBLE": 293912, "FOAM": 66544}}
+Replay 125 243758 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0125.part.png'
+Time: 00:07.29 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 125, "width": 1920, "height": 1080, "sec": 7.826, "size": 10880024, "vertices": 243758, "particles": {"FLIP": 266918, "SPRAY": 5284, "BUBBLE": 294918, "FOAM": 67330}}
+Replay 126 243592 0.7725490927696228 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0126.part.png'
+Time: 00:07.48 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 126, "width": 1920, "height": 1080, "sec": 8.017, "size": 10867563, "vertices": 243592, "particles": {"FLIP": 267676, "SPRAY": 5430, "BUBBLE": 300379, "FOAM": 64617}}
+Replay 127 244048 0.7529412508010864 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0127.part.png'
+Time: 00:07.44 (Saving: 00:00.91)
+
+FRAME {"side": "A", "f": 127, "width": 1920, "height": 1080, "sec": 7.99, "size": 10894145, "vertices": 244048, "particles": {"FLIP": 268274, "SPRAY": 4622, "BUBBLE": 307093, "FOAM": 61761}}
+Replay 128 244760 0.7372549772262573 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0128.part.png'
+Time: 00:07.47 (Saving: 00:00.90)
+
+FRAME {"side": "A", "f": 128, "width": 1920, "height": 1080, "sec": 8.018, "size": 10829057, "vertices": 244760, "particles": {"FLIP": 268786, "SPRAY": 4313, "BUBBLE": 310802, "FOAM": 61497}}
+Replay 129 244706 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0129.part.png'
+Time: 00:07.54 (Saving: 00:00.89)
+
+FRAME {"side": "A", "f": 129, "width": 1920, "height": 1080, "sec": 8.067, "size": 10896434, "vertices": 244706, "particles": {"FLIP": 269023, "SPRAY": 4332, "BUBBLE": 314595, "FOAM": 61344}}
+Replay 130 244708 0.7529412508010864 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0130.part.png'
+Time: 00:07.59 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 130, "width": 1920, "height": 1080, "sec": 8.132, "size": 10832183, "vertices": 244708, "particles": {"FLIP": 268839, "SPRAY": 4446, "BUBBLE": 317580, "FOAM": 62079}}
+Replay 131 245714 0.7372549772262573 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0131.part.png'
+Time: 00:07.26 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 131, "width": 1920, "height": 1080, "sec": 7.779, "size": 10876625, "vertices": 245714, "particles": {"FLIP": 269118, "SPRAY": 4287, "BUBBLE": 321752, "FOAM": 61229}}
+Replay 132 246432 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0132.part.png'
+Time: 00:06.95 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 132, "width": 1920, "height": 1080, "sec": 7.411, "size": 10850401, "vertices": 246432, "particles": {"FLIP": 269089, "SPRAY": 4047, "BUBBLE": 326752, "FOAM": 59098}}
+Replay 133 246692 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0133.part.png'
+Time: 00:07.05 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 133, "width": 1920, "height": 1080, "sec": 7.512, "size": 10841637, "vertices": 246692, "particles": {"FLIP": 269368, "SPRAY": 3577, "BUBBLE": 331603, "FOAM": 57411}}
+Replay 134 247024 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0134.part.png'
+Time: 00:07.02 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 134, "width": 1920, "height": 1080, "sec": 7.478, "size": 10859334, "vertices": 247024, "particles": {"FLIP": 269575, "SPRAY": 3596, "BUBBLE": 333248, "FOAM": 58411}}
+Replay 135 247494 0.760784387588501 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0135.part.png'
+Time: 00:07.02 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 135, "width": 1920, "height": 1080, "sec": 7.491, "size": 10799739, "vertices": 247494, "particles": {"FLIP": 269709, "SPRAY": 3909, "BUBBLE": 335316, "FOAM": 58642}}
+Replay 136 247866 0.7568628191947937 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0136.part.png'
+Time: 00:06.87 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 136, "width": 1920, "height": 1080, "sec": 7.317, "size": 10874246, "vertices": 247866, "particles": {"FLIP": 269874, "SPRAY": 3863, "BUBBLE": 336823, "FOAM": 59792}}
+Replay 137 248100 0.7686275243759155 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0137.part.png'
+Time: 00:06.81 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 137, "width": 1920, "height": 1080, "sec": 7.288, "size": 10795434, "vertices": 248100, "particles": {"FLIP": 270518, "SPRAY": 3935, "BUBBLE": 339068, "FOAM": 60009}}
+Replay 138 248432 0.7647059559822083 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0138.part.png'
+Time: 00:06.85 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 138, "width": 1920, "height": 1080, "sec": 7.352, "size": 10849853, "vertices": 248432, "particles": {"FLIP": 270717, "SPRAY": 4007, "BUBBLE": 340409, "FOAM": 61172}}
+Replay 139 249054 0.7725490927696228 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0139.part.png'
+Time: 00:06.93 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 139, "width": 1920, "height": 1080, "sec": 7.387, "size": 10840753, "vertices": 249054, "particles": {"FLIP": 271064, "SPRAY": 3712, "BUBBLE": 341405, "FOAM": 63003}}
+Replay 140 249200 0.7725490927696228 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0140.part.png'
+Time: 00:06.95 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 140, "width": 1920, "height": 1080, "sec": 7.436, "size": 10829756, "vertices": 249200, "particles": {"FLIP": 271393, "SPRAY": 3695, "BUBBLE": 341385, "FOAM": 65580}}
+Replay 141 249680 0.7686275243759155 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0141.part.png'
+Time: 00:06.98 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 141, "width": 1920, "height": 1080, "sec": 7.457, "size": 10849254, "vertices": 249680, "particles": {"FLIP": 271677, "SPRAY": 3812, "BUBBLE": 343767, "FOAM": 65601}}
+Replay 142 250092 0.7647059559822083 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0142.part.png'
+Time: 00:06.96 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 142, "width": 1920, "height": 1080, "sec": 7.422, "size": 10785259, "vertices": 250092, "particles": {"FLIP": 271854, "SPRAY": 3785, "BUBBLE": 346349, "FOAM": 65499}}
+Replay 143 250336 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0143.part.png'
+Time: 00:06.91 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 143, "width": 1920, "height": 1080, "sec": 7.398, "size": 10854589, "vertices": 250336, "particles": {"FLIP": 272046, "SPRAY": 4082, "BUBBLE": 349002, "FOAM": 64978}}
+Replay 145 250840 0.7686275243759155 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0145.part.png'
+Time: 00:06.92 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 145, "width": 1920, "height": 1080, "sec": 7.386, "size": 10842032, "vertices": 250840, "particles": {"FLIP": 272557, "SPRAY": 4431, "BUBBLE": 353007, "FOAM": 65261}}
+Replay 147 251558 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0147.part.png'
+Time: 00:06.93 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 147, "width": 1920, "height": 1080, "sec": 7.397, "size": 10792534, "vertices": 251558, "particles": {"FLIP": 273617, "SPRAY": 4228, "BUBBLE": 358239, "FOAM": 64838}}
+Replay 148 251996 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0148.part.png'
+Time: 00:07.05 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 148, "width": 1920, "height": 1080, "sec": 7.533, "size": 10848193, "vertices": 251996, "particles": {"FLIP": 273961, "SPRAY": 4327, "BUBBLE": 360501, "FOAM": 64811}}
+Replay 149 252508 0.7725490927696228 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0149.part.png'
+Time: 00:07.02 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 149, "width": 1920, "height": 1080, "sec": 7.5, "size": 10796636, "vertices": 252508, "particles": {"FLIP": 274200, "SPRAY": 4016, "BUBBLE": 363484, "FOAM": 64475}}
+Replay 150 252798 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0150.part.png'
+Time: 00:06.92 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 150, "width": 1920, "height": 1080, "sec": 7.411, "size": 10842743, "vertices": 252798, "particles": {"FLIP": 274534, "SPRAY": 4008, "BUBBLE": 364522, "FOAM": 65692}}
+Replay 151 253098 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0151.part.png'
+Time: 00:06.97 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 151, "width": 1920, "height": 1080, "sec": 7.462, "size": 10838926, "vertices": 253098, "particles": {"FLIP": 274776, "SPRAY": 4298, "BUBBLE": 366024, "FOAM": 66114}}
+Replay 152 253326 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0152.part.png'
+Time: 00:06.97 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 152, "width": 1920, "height": 1080, "sec": 7.462, "size": 10783676, "vertices": 253326, "particles": {"FLIP": 275260, "SPRAY": 4368, "BUBBLE": 366083, "FOAM": 68193}}
+Replay 153 253682 0.7843137979507446 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0153.part.png'
+Time: 00:06.94 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 153, "width": 1920, "height": 1080, "sec": 7.422, "size": 10859549, "vertices": 253682, "particles": {"FLIP": 275574, "SPRAY": 4666, "BUBBLE": 367390, "FOAM": 68757}}
+Replay 154 253992 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0154.part.png'
+Time: 00:06.85 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 154, "width": 1920, "height": 1080, "sec": 7.35, "size": 10792566, "vertices": 253992, "particles": {"FLIP": 276029, "SPRAY": 4821, "BUBBLE": 367904, "FOAM": 70291}}
+Replay 155 254446 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0155.part.png'
+Time: 00:06.92 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 155, "width": 1920, "height": 1080, "sec": 7.41, "size": 10820222, "vertices": 254446, "particles": {"FLIP": 276289, "SPRAY": 5310, "BUBBLE": 369208, "FOAM": 70619}}
+Replay 156 254806 0.7725490927696228 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0156.part.png'
+Time: 00:07.01 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 156, "width": 1920, "height": 1080, "sec": 7.491, "size": 10848587, "vertices": 254806, "particles": {"FLIP": 276478, "SPRAY": 5171, "BUBBLE": 371628, "FOAM": 70496}}
+Replay 158 255284 0.7843137979507446 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0158.part.png'
+Time: 00:06.86 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 158, "width": 1920, "height": 1080, "sec": 7.368, "size": 10848960, "vertices": 255284, "particles": {"FLIP": 277316, "SPRAY": 5002, "BUBBLE": 375996, "FOAM": 70444}}
+Replay 159 255548 0.7882353067398071 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0159.part.png'
+Time: 00:06.88 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 159, "width": 1920, "height": 1080, "sec": 7.362, "size": 10830564, "vertices": 255548, "particles": {"FLIP": 277604, "SPRAY": 4886, "BUBBLE": 377498, "FOAM": 71183}}
+Replay 160 256078 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0160.part.png'
+Time: 00:06.87 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 160, "width": 1920, "height": 1080, "sec": 7.372, "size": 10840216, "vertices": 256078, "particles": {"FLIP": 277835, "SPRAY": 4546, "BUBBLE": 378674, "FOAM": 72488}}
+Replay 161 256434 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0161.part.png'
+Time: 00:06.90 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 161, "width": 1920, "height": 1080, "sec": 7.382, "size": 10846765, "vertices": 256434, "particles": {"FLIP": 278044, "SPRAY": 4505, "BUBBLE": 380436, "FOAM": 72910}}
+Replay 162 256628 0.7764707207679749 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0162.part.png'
+Time: 00:06.79 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 162, "width": 1920, "height": 1080, "sec": 7.296, "size": 10785634, "vertices": 256628, "particles": {"FLIP": 278352, "SPRAY": 4512, "BUBBLE": 382190, "FOAM": 73280}}
+Replay 163 256840 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0163.part.png'
+Time: 00:06.91 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 163, "width": 1920, "height": 1080, "sec": 7.417, "size": 10844324, "vertices": 256840, "particles": {"FLIP": 278572, "SPRAY": 4718, "BUBBLE": 384516, "FOAM": 72902}}
+Replay 164 257132 0.7843137979507446 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0164.part.png'
+Time: 00:06.97 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 164, "width": 1920, "height": 1080, "sec": 7.472, "size": 10833670, "vertices": 257132, "particles": {"FLIP": 278698, "SPRAY": 4659, "BUBBLE": 385903, "FOAM": 73680}}
+Replay 165 257374 0.7803922295570374 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0165.part.png'
+Time: 00:07.03 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 165, "width": 1920, "height": 1080, "sec": 7.53, "size": 10797205, "vertices": 257374, "particles": {"FLIP": 278813, "SPRAY": 4717, "BUBBLE": 388146, "FOAM": 73505}}
+Replay 166 257792 0.7843137979507446 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0166.part.png'
+Time: 00:06.98 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 166, "width": 1920, "height": 1080, "sec": 7.474, "size": 10843105, "vertices": 257792, "particles": {"FLIP": 278901, "SPRAY": 5082, "BUBBLE": 389483, "FOAM": 73972}}
+Replay 167 258032 0.7882353067398071 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0167.part.png'
+Time: 00:06.92 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 167, "width": 1920, "height": 1080, "sec": 7.409, "size": 10784171, "vertices": 258032, "particles": {"FLIP": 278960, "SPRAY": 5250, "BUBBLE": 390546, "FOAM": 74922}}
+Replay 168 258334 0.803921639919281 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0168.part.png'
+Time: 00:07.03 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 168, "width": 1920, "height": 1080, "sec": 7.531, "size": 10812832, "vertices": 258334, "particles": {"FLIP": 278926, "SPRAY": 5365, "BUBBLE": 391821, "FOAM": 75776}}
+Replay 169 258600 0.8000000715255737 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0169.part.png'
+Time: 00:06.89 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 169, "width": 1920, "height": 1080, "sec": 7.39, "size": 10816110, "vertices": 258600, "particles": {"FLIP": 278863, "SPRAY": 5368, "BUBBLE": 394390, "FOAM": 75511}}
+Replay 170 258824 0.7882353067398071 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0170.part.png'
+Time: 00:06.85 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 170, "width": 1920, "height": 1080, "sec": 7.348, "size": 10753913, "vertices": 258824, "particles": {"FLIP": 279109, "SPRAY": 5565, "BUBBLE": 396394, "FOAM": 75621}}
+Replay 171 259066 0.7882353067398071 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0171.part.png'
+Time: 00:06.93 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 171, "width": 1920, "height": 1080, "sec": 7.432, "size": 10801435, "vertices": 259066, "particles": {"FLIP": 279342, "SPRAY": 5821, "BUBBLE": 398129, "FOAM": 75905}}
+Replay 172 259074 0.7843137979507446 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0172.part.png'
+Time: 00:06.77 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 172, "width": 1920, "height": 1080, "sec": 7.283, "size": 10807828, "vertices": 259074, "particles": {"FLIP": 279307, "SPRAY": 6073, "BUBBLE": 399135, "FOAM": 76933}}
+Replay 173 259078 0.7882353067398071 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0173.part.png'
+Time: 00:06.91 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 173, "width": 1920, "height": 1080, "sec": 7.409, "size": 10780689, "vertices": 259078, "particles": {"FLIP": 279569, "SPRAY": 6152, "BUBBLE": 400278, "FOAM": 77986}}
+Replay 174 259332 0.792156994342804 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0174.part.png'
+Time: 00:06.88 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 174, "width": 1920, "height": 1080, "sec": 7.389, "size": 10822254, "vertices": 259332, "particles": {"FLIP": 279774, "SPRAY": 6339, "BUBBLE": 399853, "FOAM": 80558}}
+Replay 175 259596 0.8078432083129883 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0175.part.png'
+Time: 00:06.92 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 175, "width": 1920, "height": 1080, "sec": 7.422, "size": 10793637, "vertices": 259596, "particles": {"FLIP": 280191, "SPRAY": 6449, "BUBBLE": 400470, "FOAM": 82133}}
+Replay 176 259654 0.792156994342804 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0176.part.png'
+Time: 00:06.92 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 176, "width": 1920, "height": 1080, "sec": 7.432, "size": 10821094, "vertices": 259654, "particles": {"FLIP": 280358, "SPRAY": 6402, "BUBBLE": 402680, "FOAM": 82396}}
+Replay 177 259736 0.792156994342804 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0177.part.png'
+Time: 00:06.81 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 177, "width": 1920, "height": 1080, "sec": 7.328, "size": 10838654, "vertices": 259736, "particles": {"FLIP": 280667, "SPRAY": 6685, "BUBBLE": 404507, "FOAM": 82768}}
+Replay 178 259810 0.8000000715255737 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0178.part.png'
+Time: 00:06.94 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 178, "width": 1920, "height": 1080, "sec": 7.455, "size": 10803191, "vertices": 259810, "particles": {"FLIP": 280709, "SPRAY": 6507, "BUBBLE": 405418, "FOAM": 84647}}
+Replay 179 259976 0.8000000715255737 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0179.part.png'
+Time: 00:06.94 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 179, "width": 1920, "height": 1080, "sec": 7.442, "size": 10849155, "vertices": 259976, "particles": {"FLIP": 281053, "SPRAY": 6619, "BUBBLE": 407263, "FOAM": 85281}}
+Replay 180 260210 0.8000000715255737 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0180.part.png'
+Time: 00:07.01 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 180, "width": 1920, "height": 1080, "sec": 7.548, "size": 10813370, "vertices": 260210, "particles": {"FLIP": 281214, "SPRAY": 6785, "BUBBLE": 409285, "FOAM": 85726}}
+Replay 181 260328 0.8000000715255737 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0181.part.png'
+Time: 00:06.90 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 181, "width": 1920, "height": 1080, "sec": 7.401, "size": 10797906, "vertices": 260328, "particles": {"FLIP": 281243, "SPRAY": 6702, "BUBBLE": 410847, "FOAM": 86938}}
+Replay 182 260530 0.803921639919281 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0182.part.png'
+Time: 00:07.04 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 182, "width": 1920, "height": 1080, "sec": 7.541, "size": 10834221, "vertices": 260530, "particles": {"FLIP": 281287, "SPRAY": 6644, "BUBBLE": 412512, "FOAM": 88093}}
+Replay 183 260602 0.803921639919281 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0183.part.png'
+Time: 00:06.93 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 183, "width": 1920, "height": 1080, "sec": 7.452, "size": 10801256, "vertices": 260602, "particles": {"FLIP": 281348, "SPRAY": 6769, "BUBBLE": 414807, "FOAM": 88504}}
+Replay 184 260662 0.8117647767066956 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0184.part.png'
+Time: 00:06.80 (Saving: 00:00.71)
+
+FRAME {"side": "A", "f": 184, "width": 1920, "height": 1080, "sec": 7.316, "size": 10812379, "vertices": 260662, "particles": {"FLIP": 281172, "SPRAY": 6861, "BUBBLE": 417126, "FOAM": 88976}}
+Replay 186 260962 0.803921639919281 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0186.part.png'
+Time: 00:06.85 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 186, "width": 1920, "height": 1080, "sec": 7.386, "size": 10785839, "vertices": 260962, "particles": {"FLIP": 281155, "SPRAY": 6905, "BUBBLE": 419444, "FOAM": 92408}}
+Replay 187 260904 0.7960785627365112 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0187.part.png'
+Time: 00:06.88 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 187, "width": 1920, "height": 1080, "sec": 7.405, "size": 10835025, "vertices": 260904, "particles": {"FLIP": 281238, "SPRAY": 6979, "BUBBLE": 420491, "FOAM": 94266}}
+Replay 188 261062 0.792156994342804 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0188.part.png'
+Time: 00:06.90 (Saving: 00:00.79)
+
+FRAME {"side": "A", "f": 188, "width": 1920, "height": 1080, "sec": 7.425, "size": 10840197, "vertices": 261062, "particles": {"FLIP": 281079, "SPRAY": 7367, "BUBBLE": 422099, "FOAM": 95238}}
+Replay 189 261084 0.8000000715255737 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0189.part.png'
+Time: 00:06.82 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 189, "width": 1920, "height": 1080, "sec": 7.32, "size": 10807502, "vertices": 261084, "particles": {"FLIP": 281237, "SPRAY": 7523, "BUBBLE": 423906, "FOAM": 96301}}
+Replay 190 261154 0.7960785627365112 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0190.part.png'
+Time: 00:06.91 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 190, "width": 1920, "height": 1080, "sec": 7.445, "size": 10842487, "vertices": 261154, "particles": {"FLIP": 281175, "SPRAY": 7724, "BUBBLE": 424726, "FOAM": 98298}}
+Replay 191 261222 0.8313726186752319 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0191.part.png'
+Time: 00:06.87 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 191, "width": 1920, "height": 1080, "sec": 7.372, "size": 10845081, "vertices": 261222, "particles": {"FLIP": 281252, "SPRAY": 7338, "BUBBLE": 426783, "FOAM": 99797}}
+Replay 193 261484 0.8431373238563538 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0193.part.png'
+Time: 00:06.94 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 193, "width": 1920, "height": 1080, "sec": 7.463, "size": 10851642, "vertices": 261484, "particles": {"FLIP": 281587, "SPRAY": 7708, "BUBBLE": 431122, "FOAM": 101647}}
+Replay 194 261644 0.847058892250061 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0194.part.png'
+Time: 00:06.86 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 194, "width": 1920, "height": 1080, "sec": 7.402, "size": 10839915, "vertices": 261644, "particles": {"FLIP": 281758, "SPRAY": 7990, "BUBBLE": 432947, "FOAM": 102943}}
+Replay 195 261770 0.8313726186752319 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0195.part.png'
+Time: 00:06.90 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 195, "width": 1920, "height": 1080, "sec": 7.408, "size": 10877657, "vertices": 261770, "particles": {"FLIP": 281863, "SPRAY": 8073, "BUBBLE": 435750, "FOAM": 103522}}
+Replay 196 261920 0.847058892250061 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0196.part.png'
+Time: 00:06.94 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 196, "width": 1920, "height": 1080, "sec": 7.478, "size": 10866240, "vertices": 261920, "particles": {"FLIP": 282137, "SPRAY": 8190, "BUBBLE": 437960, "FOAM": 104640}}
+Replay 197 262048 0.847058892250061 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0197.part.png'
+Time: 00:06.91 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 197, "width": 1920, "height": 1080, "sec": 7.431, "size": 10848902, "vertices": 262048, "particles": {"FLIP": 281961, "SPRAY": 8102, "BUBBLE": 440744, "FOAM": 105439}}
+Replay 198 261978 0.847058892250061 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0198.part.png'
+Time: 00:06.81 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 198, "width": 1920, "height": 1080, "sec": 7.337, "size": 10876272, "vertices": 261978, "particles": {"FLIP": 282115, "SPRAY": 8044, "BUBBLE": 443363, "FOAM": 106484}}
+Replay 199 262060 0.847058892250061 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0199.part.png'
+Time: 00:06.93 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 199, "width": 1920, "height": 1080, "sec": 7.454, "size": 10863207, "vertices": 262060, "particles": {"FLIP": 282255, "SPRAY": 8115, "BUBBLE": 446159, "FOAM": 107338}}
+Replay 201 261850 0.8509804606437683 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0201.part.png'
+Time: 00:06.98 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 201, "width": 1920, "height": 1080, "sec": 7.501, "size": 10884486, "vertices": 261850, "particles": {"FLIP": 281993, "SPRAY": 8457, "BUBBLE": 452211, "FOAM": 108711}}
+Replay 202 261852 0.8549020290374756 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0202.part.png'
+Time: 00:06.99 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 202, "width": 1920, "height": 1080, "sec": 7.518, "size": 10861509, "vertices": 261852, "particles": {"FLIP": 281869, "SPRAY": 8684, "BUBBLE": 453370, "FOAM": 111301}}
+Replay 203 261904 0.8431373238563538 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0203.part.png'
+Time: 00:06.99 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 203, "width": 1920, "height": 1080, "sec": 7.535, "size": 10867559, "vertices": 261904, "particles": {"FLIP": 281837, "SPRAY": 8754, "BUBBLE": 456756, "FOAM": 111930}}
+Replay 204 262046 0.8509804606437683 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0204.part.png'
+Time: 00:07.06 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 204, "width": 1920, "height": 1080, "sec": 7.598, "size": 10902248, "vertices": 262046, "particles": {"FLIP": 281744, "SPRAY": 8967, "BUBBLE": 458612, "FOAM": 114007}}
+Replay 205 262034 0.8431373238563538 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0205.part.png'
+Time: 00:06.94 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 205, "width": 1920, "height": 1080, "sec": 7.506, "size": 10872006, "vertices": 262034, "particles": {"FLIP": 281530, "SPRAY": 8937, "BUBBLE": 461764, "FOAM": 114972}}
+Replay 206 261948 0.847058892250061 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0206.part.png'
+Time: 00:06.98 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 206, "width": 1920, "height": 1080, "sec": 7.501, "size": 10909700, "vertices": 261948, "particles": {"FLIP": 281660, "SPRAY": 8927, "BUBBLE": 465770, "FOAM": 115053}}
+Replay 207 261866 0.8392157554626465 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0207.part.png'
+Time: 00:07.06 (Saving: 00:00.79)
+
+FRAME {"side": "A", "f": 207, "width": 1920, "height": 1080, "sec": 7.607, "size": 10903913, "vertices": 261866, "particles": {"FLIP": 281235, "SPRAY": 8878, "BUBBLE": 469140, "FOAM": 115837}}
+Replay 208 262104 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0208.part.png'
+Time: 00:07.00 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 208, "width": 1920, "height": 1080, "sec": 7.52, "size": 10881218, "vertices": 262104, "particles": {"FLIP": 281259, "SPRAY": 8747, "BUBBLE": 471406, "FOAM": 117863}}
+Replay 209 262212 0.8117647767066956 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0209.part.png'
+Time: 00:07.03 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 209, "width": 1920, "height": 1080, "sec": 7.569, "size": 10899494, "vertices": 262212, "particles": {"FLIP": 281198, "SPRAY": 9001, "BUBBLE": 474269, "FOAM": 118853}}
+Replay 210 262256 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0210.part.png'
+Time: 00:07.05 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 210, "width": 1920, "height": 1080, "sec": 7.592, "size": 10879590, "vertices": 262256, "particles": {"FLIP": 281035, "SPRAY": 9091, "BUBBLE": 477089, "FOAM": 120126}}
+Replay 211 262418 0.847058892250061 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0211.part.png'
+Time: 00:06.98 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 211, "width": 1920, "height": 1080, "sec": 7.523, "size": 10891412, "vertices": 262418, "particles": {"FLIP": 280868, "SPRAY": 8988, "BUBBLE": 480076, "FOAM": 121531}}
+Replay 212 262308 0.8588235974311829 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0212.part.png'
+Time: 00:07.00 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 212, "width": 1920, "height": 1080, "sec": 7.538, "size": 10887479, "vertices": 262308, "particles": {"FLIP": 280597, "SPRAY": 9060, "BUBBLE": 481356, "FOAM": 124562}}
+Replay 213 262342 0.8549020290374756 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0213.part.png'
+Time: 00:06.96 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 213, "width": 1920, "height": 1080, "sec": 7.498, "size": 10867989, "vertices": 262342, "particles": {"FLIP": 280337, "SPRAY": 8996, "BUBBLE": 483156, "FOAM": 127246}}
+Replay 214 262104 0.847058892250061 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0214.part.png'
+Time: 00:07.07 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 214, "width": 1920, "height": 1080, "sec": 7.594, "size": 10907698, "vertices": 262104, "particles": {"FLIP": 280119, "SPRAY": 9009, "BUBBLE": 486467, "FOAM": 128357}}
+Replay 215 262052 0.8431373238563538 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0215.part.png'
+Time: 00:07.11 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 215, "width": 1920, "height": 1080, "sec": 7.64, "size": 10901328, "vertices": 262052, "particles": {"FLIP": 279851, "SPRAY": 9236, "BUBBLE": 489932, "FOAM": 129032}}
+Replay 216 262134 0.8392157554626465 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0216.part.png'
+Time: 00:06.52 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 216, "width": 1920, "height": 1080, "sec": 7.064, "size": 10869116, "vertices": 262134, "particles": {"FLIP": 279618, "SPRAY": 9169, "BUBBLE": 493213, "FOAM": 130188}}
+Replay 217 262152 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0217.part.png'
+Time: 00:06.31 (Saving: 00:00.71)
+
+FRAME {"side": "A", "f": 217, "width": 1920, "height": 1080, "sec": 6.844, "size": 10913688, "vertices": 262152, "particles": {"FLIP": 279445, "SPRAY": 9364, "BUBBLE": 496868, "FOAM": 130673}}
+Replay 218 262276 0.8235294818878174 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0218.part.png'
+Time: 00:06.23 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 218, "width": 1920, "height": 1080, "sec": 6.779, "size": 10909801, "vertices": 262276, "particles": {"FLIP": 279609, "SPRAY": 9704, "BUBBLE": 501084, "FOAM": 130532}}
+Replay 219 262410 0.8156862854957581 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0219.part.png'
+Time: 00:06.26 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 219, "width": 1920, "height": 1080, "sec": 6.806, "size": 10925230, "vertices": 262410, "particles": {"FLIP": 279383, "SPRAY": 9828, "BUBBLE": 505259, "FOAM": 130606}}
+Replay 220 262382 0.8156862854957581 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0220.part.png'
+Time: 00:06.18 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 220, "width": 1920, "height": 1080, "sec": 6.724, "size": 10940033, "vertices": 262382, "particles": {"FLIP": 279180, "SPRAY": 9927, "BUBBLE": 510651, "FOAM": 129395}}
+Replay 221 262504 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0221.part.png'
+Time: 00:06.12 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 221, "width": 1920, "height": 1080, "sec": 6.662, "size": 10908797, "vertices": 262504, "particles": {"FLIP": 279011, "SPRAY": 9917, "BUBBLE": 516062, "FOAM": 128095}}
+Replay 222 262548 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0222.part.png'
+Time: 00:06.17 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 222, "width": 1920, "height": 1080, "sec": 6.708, "size": 10939835, "vertices": 262548, "particles": {"FLIP": 278635, "SPRAY": 10203, "BUBBLE": 518217, "FOAM": 129780}}
+Replay 223 262476 0.8313726186752319 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0223.part.png'
+Time: 00:06.12 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 223, "width": 1920, "height": 1080, "sec": 6.662, "size": 10943710, "vertices": 262476, "particles": {"FLIP": 278188, "SPRAY": 9902, "BUBBLE": 526317, "FOAM": 126105}}
+Replay 225 262586 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0225.part.png'
+Time: 00:06.16 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 225, "width": 1920, "height": 1080, "sec": 6.702, "size": 10950444, "vertices": 262586, "particles": {"FLIP": 277311, "SPRAY": 10199, "BUBBLE": 533108, "FOAM": 126909}}
+Replay 226 262740 0.8196079134941101 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0226.part.png'
+Time: 00:06.13 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 226, "width": 1920, "height": 1080, "sec": 6.68, "size": 10921755, "vertices": 262740, "particles": {"FLIP": 276844, "SPRAY": 10088, "BUBBLE": 536901, "FOAM": 127142}}
+Replay 227 262848 0.8235294818878174 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0227.part.png'
+Time: 00:06.15 (Saving: 00:00.76)
+
+FRAME {"side": "A", "f": 227, "width": 1920, "height": 1080, "sec": 6.696, "size": 10948936, "vertices": 262848, "particles": {"FLIP": 276513, "SPRAY": 9813, "BUBBLE": 540486, "FOAM": 127651}}
+Replay 228 262672 0.8235294818878174 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0228.part.png'
+Time: 00:06.20 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 228, "width": 1920, "height": 1080, "sec": 6.745, "size": 10942212, "vertices": 262672, "particles": {"FLIP": 276050, "SPRAY": 10139, "BUBBLE": 542104, "FOAM": 129390}}
+Replay 229 262794 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0229.part.png'
+Time: 00:06.19 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 229, "width": 1920, "height": 1080, "sec": 6.74, "size": 10926987, "vertices": 262794, "particles": {"FLIP": 275498, "SPRAY": 10308, "BUBBLE": 544128, "FOAM": 130820}}
+Replay 230 262890 0.8352941274642944 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0230.part.png'
+Time: 00:06.26 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 230, "width": 1920, "height": 1080, "sec": 6.813, "size": 10957723, "vertices": 262890, "particles": {"FLIP": 274971, "SPRAY": 10925, "BUBBLE": 549269, "FOAM": 128597}}
+Replay 231 262760 0.8352941274642944 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0231.part.png'
+Time: 00:06.21 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 231, "width": 1920, "height": 1080, "sec": 6.762, "size": 10928200, "vertices": 262760, "particles": {"FLIP": 274509, "SPRAY": 11125, "BUBBLE": 552315, "FOAM": 128777}}
+Replay 232 262910 0.8352941274642944 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0232.part.png'
+Time: 00:06.26 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 232, "width": 1920, "height": 1080, "sec": 6.815, "size": 10943351, "vertices": 262910, "particles": {"FLIP": 274323, "SPRAY": 11493, "BUBBLE": 555121, "FOAM": 128997}}
+Replay 233 262936 0.8274510502815247 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0233.part.png'
+Time: 00:06.14 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 233, "width": 1920, "height": 1080, "sec": 6.699, "size": 10944661, "vertices": 262936, "particles": {"FLIP": 274065, "SPRAY": 11337, "BUBBLE": 557398, "FOAM": 130280}}
+Replay 234 263026 0.8509804606437683 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0234.part.png'
+Time: 00:06.20 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 234, "width": 1920, "height": 1080, "sec": 6.752, "size": 10932417, "vertices": 263026, "particles": {"FLIP": 273856, "SPRAY": 11033, "BUBBLE": 560224, "FOAM": 131194}}
+Replay 235 262948 0.8588235974311829 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0235.part.png'
+Time: 00:06.21 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 235, "width": 1920, "height": 1080, "sec": 6.76, "size": 10958045, "vertices": 262948, "particles": {"FLIP": 273485, "SPRAY": 11114, "BUBBLE": 560207, "FOAM": 134518}}
+Replay 236 262812 0.8588235974311829 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0236.part.png'
+Time: 00:06.25 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 236, "width": 1920, "height": 1080, "sec": 6.799, "size": 10924998, "vertices": 262812, "particles": {"FLIP": 273181, "SPRAY": 11443, "BUBBLE": 560336, "FOAM": 137371}}
+Replay 237 262640 0.8509804606437683 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0237.part.png'
+Time: 00:06.20 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 237, "width": 1920, "height": 1080, "sec": 6.754, "size": 10944395, "vertices": 262640, "particles": {"FLIP": 272965, "SPRAY": 11339, "BUBBLE": 560332, "FOAM": 140767}}
+Replay 238 262656 0.8588235974311829 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0238.part.png'
+Time: 00:06.28 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 238, "width": 1920, "height": 1080, "sec": 6.837, "size": 10948166, "vertices": 262656, "particles": {"FLIP": 272732, "SPRAY": 11770, "BUBBLE": 561304, "FOAM": 142537}}
+Replay 239 262342 0.8627451658248901 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0239.part.png'
+Time: 00:06.28 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 239, "width": 1920, "height": 1080, "sec": 6.836, "size": 10931760, "vertices": 262342, "particles": {"FLIP": 272011, "SPRAY": 12212, "BUBBLE": 562295, "FOAM": 144251}}
+Replay 240 262444 0.8588235974311829 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0240.part.png'
+Time: 00:06.26 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 240, "width": 1920, "height": 1080, "sec": 6.813, "size": 10969027, "vertices": 262444, "particles": {"FLIP": 271614, "SPRAY": 12639, "BUBBLE": 564244, "FOAM": 145051}}
+Replay 241 262626 0.8705883622169495 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0241.part.png'
+Time: 00:06.18 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 241, "width": 1920, "height": 1080, "sec": 6.734, "size": 10951554, "vertices": 262626, "particles": {"FLIP": 271220, "SPRAY": 12696, "BUBBLE": 565223, "FOAM": 147163}}
+Replay 242 262870 0.8705883622169495 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0242.part.png'
+Time: 00:06.14 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 242, "width": 1920, "height": 1080, "sec": 6.7, "size": 10967026, "vertices": 262870, "particles": {"FLIP": 271282, "SPRAY": 12774, "BUBBLE": 569141, "FOAM": 146247}}
+Replay 243 263172 0.8784314393997192 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0243.part.png'
+Time: 00:06.12 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 243, "width": 1920, "height": 1080, "sec": 6.683, "size": 10961895, "vertices": 263172, "particles": {"FLIP": 271293, "SPRAY": 12321, "BUBBLE": 571084, "FOAM": 147912}}
+Replay 244 263094 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0244.part.png'
+Time: 00:06.11 (Saving: 00:00.71)
+
+FRAME {"side": "A", "f": 244, "width": 1920, "height": 1080, "sec": 6.671, "size": 10956418, "vertices": 263094, "particles": {"FLIP": 271297, "SPRAY": 11948, "BUBBLE": 573483, "FOAM": 149009}}
+Replay 245 262848 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0245.part.png'
+Time: 00:06.17 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 245, "width": 1920, "height": 1080, "sec": 6.733, "size": 10970697, "vertices": 262848, "particles": {"FLIP": 271152, "SPRAY": 12257, "BUBBLE": 574836, "FOAM": 150447}}
+Replay 246 262990 0.8784314393997192 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0246.part.png'
+Time: 00:06.19 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 246, "width": 1920, "height": 1080, "sec": 6.764, "size": 10953693, "vertices": 262990, "particles": {"FLIP": 270767, "SPRAY": 12394, "BUBBLE": 576989, "FOAM": 151241}}
+Replay 247 263066 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0247.part.png'
+Time: 00:06.15 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 247, "width": 1920, "height": 1080, "sec": 6.709, "size": 10978371, "vertices": 263066, "particles": {"FLIP": 270721, "SPRAY": 12019, "BUBBLE": 578128, "FOAM": 153597}}
+Replay 248 263184 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0248.part.png'
+Time: 00:06.16 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 248, "width": 1920, "height": 1080, "sec": 6.729, "size": 10959145, "vertices": 263184, "particles": {"FLIP": 270239, "SPRAY": 12611, "BUBBLE": 577587, "FOAM": 156582}}
+Replay 249 263342 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0249.part.png'
+Time: 00:06.20 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 249, "width": 1920, "height": 1080, "sec": 6.761, "size": 10951043, "vertices": 263342, "particles": {"FLIP": 270034, "SPRAY": 12702, "BUBBLE": 578101, "FOAM": 159061}}
+Replay 250 263456 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0250.part.png'
+Time: 00:06.25 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 250, "width": 1920, "height": 1080, "sec": 6.819, "size": 10967949, "vertices": 263456, "particles": {"FLIP": 269731, "SPRAY": 12250, "BUBBLE": 580525, "FOAM": 160073}}
+Replay 251 263332 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0251.part.png'
+Time: 00:06.17 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 251, "width": 1920, "height": 1080, "sec": 6.739, "size": 10942472, "vertices": 263332, "particles": {"FLIP": 269364, "SPRAY": 12298, "BUBBLE": 582769, "FOAM": 160782}}
+Replay 252 263452 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0252.part.png'
+Time: 00:06.16 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 252, "width": 1920, "height": 1080, "sec": 6.728, "size": 10961378, "vertices": 263452, "particles": {"FLIP": 269276, "SPRAY": 12533, "BUBBLE": 584761, "FOAM": 161470}}
+Replay 253 263632 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0253.part.png'
+Time: 00:06.17 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 253, "width": 1920, "height": 1080, "sec": 6.744, "size": 10944144, "vertices": 263632, "particles": {"FLIP": 269160, "SPRAY": 13286, "BUBBLE": 585567, "FOAM": 162852}}
+Replay 254 263620 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0254.part.png'
+Time: 00:06.16 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 254, "width": 1920, "height": 1080, "sec": 6.727, "size": 10970139, "vertices": 263620, "particles": {"FLIP": 268727, "SPRAY": 13708, "BUBBLE": 586129, "FOAM": 164714}}
+Replay 255 263674 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0255.part.png'
+Time: 00:06.18 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 255, "width": 1920, "height": 1080, "sec": 6.747, "size": 10962227, "vertices": 263674, "particles": {"FLIP": 268659, "SPRAY": 14186, "BUBBLE": 589343, "FOAM": 163806}}
+Replay 256 263894 0.8784314393997192 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0256.part.png'
+Time: 00:06.16 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 256, "width": 1920, "height": 1080, "sec": 6.732, "size": 10967245, "vertices": 263894, "particles": {"FLIP": 268239, "SPRAY": 14746, "BUBBLE": 591154, "FOAM": 164201}}
+Replay 257 264028 0.8705883622169495 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0257.part.png'
+Time: 00:06.22 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 257, "width": 1920, "height": 1080, "sec": 6.792, "size": 10982985, "vertices": 264028, "particles": {"FLIP": 267851, "SPRAY": 14347, "BUBBLE": 594081, "FOAM": 164398}}
+Replay 258 264096 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0258.part.png'
+Time: 00:06.21 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 258, "width": 1920, "height": 1080, "sec": 6.776, "size": 10943767, "vertices": 264096, "particles": {"FLIP": 267902, "SPRAY": 13779, "BUBBLE": 596865, "FOAM": 164870}}
+Replay 259 264252 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0259.part.png'
+Time: 00:06.30 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 259, "width": 1920, "height": 1080, "sec": 6.874, "size": 10963467, "vertices": 264252, "particles": {"FLIP": 267791, "SPRAY": 14011, "BUBBLE": 598181, "FOAM": 165961}}
+Replay 260 264414 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0260.part.png'
+Time: 00:06.30 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 260, "width": 1920, "height": 1080, "sec": 6.886, "size": 10943892, "vertices": 264414, "particles": {"FLIP": 267718, "SPRAY": 14040, "BUBBLE": 600005, "FOAM": 166689}}
+Replay 261 264554 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0261.part.png'
+Time: 00:06.32 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 261, "width": 1920, "height": 1080, "sec": 6.893, "size": 10967629, "vertices": 264554, "particles": {"FLIP": 267651, "SPRAY": 13463, "BUBBLE": 602724, "FOAM": 167188}}
+Replay 262 264582 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0262.part.png'
+Time: 00:06.31 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 262, "width": 1920, "height": 1080, "sec": 6.89, "size": 10946111, "vertices": 264582, "particles": {"FLIP": 267408, "SPRAY": 13612, "BUBBLE": 600068, "FOAM": 172307}}
+Replay 263 264646 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0263.part.png'
+Time: 00:06.19 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 263, "width": 1920, "height": 1080, "sec": 6.768, "size": 10953880, "vertices": 264646, "particles": {"FLIP": 267387, "SPRAY": 13450, "BUBBLE": 601267, "FOAM": 173863}}
+Replay 265 264672 0.8784314393997192 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0265.part.png'
+Time: 00:06.27 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 265, "width": 1920, "height": 1080, "sec": 6.853, "size": 10956618, "vertices": 264672, "particles": {"FLIP": 267352, "SPRAY": 13013, "BUBBLE": 604995, "FOAM": 175891}}
+Replay 266 264572 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0266.part.png'
+Time: 00:06.30 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 266, "width": 1920, "height": 1080, "sec": 6.888, "size": 10966421, "vertices": 264572, "particles": {"FLIP": 267249, "SPRAY": 13153, "BUBBLE": 606048, "FOAM": 177507}}
+Replay 267 264720 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0267.part.png'
+Time: 00:06.19 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 267, "width": 1920, "height": 1080, "sec": 6.769, "size": 10951379, "vertices": 264720, "particles": {"FLIP": 267165, "SPRAY": 13608, "BUBBLE": 607537, "FOAM": 178558}}
+Replay 268 264620 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0268.part.png'
+Time: 00:06.23 (Saving: 00:00.71)
+
+FRAME {"side": "A", "f": 268, "width": 1920, "height": 1080, "sec": 6.809, "size": 10973379, "vertices": 264620, "particles": {"FLIP": 267069, "SPRAY": 13901, "BUBBLE": 607725, "FOAM": 181250}}
+Replay 269 264382 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0269.part.png'
+Time: 00:06.31 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 269, "width": 1920, "height": 1080, "sec": 6.896, "size": 10939447, "vertices": 264382, "particles": {"FLIP": 266897, "SPRAY": 13732, "BUBBLE": 610464, "FOAM": 181979}}
+Replay 270 264304 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0270.part.png'
+Time: 00:06.33 (Saving: 00:00.71)
+
+FRAME {"side": "A", "f": 270, "width": 1920, "height": 1080, "sec": 6.908, "size": 10963915, "vertices": 264304, "particles": {"FLIP": 266903, "SPRAY": 13913, "BUBBLE": 612246, "FOAM": 183316}}
+Replay 271 264468 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0271.part.png'
+Time: 00:06.25 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 271, "width": 1920, "height": 1080, "sec": 6.828, "size": 10942805, "vertices": 264468, "particles": {"FLIP": 267248, "SPRAY": 14427, "BUBBLE": 613489, "FOAM": 184857}}
+Replay 272 264414 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0272.part.png'
+Time: 00:06.31 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 272, "width": 1920, "height": 1080, "sec": 6.897, "size": 10968613, "vertices": 264414, "particles": {"FLIP": 267288, "SPRAY": 14821, "BUBBLE": 615088, "FOAM": 186103}}
+Replay 273 264482 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0273.part.png'
+Time: 00:06.32 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 273, "width": 1920, "height": 1080, "sec": 6.906, "size": 10927419, "vertices": 264482, "particles": {"FLIP": 267012, "SPRAY": 14885, "BUBBLE": 617636, "FOAM": 186608}}
+Replay 274 264808 0.8901961445808411 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0274.part.png'
+Time: 00:06.34 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 274, "width": 1920, "height": 1080, "sec": 6.928, "size": 10950031, "vertices": 264808, "particles": {"FLIP": 266843, "SPRAY": 14539, "BUBBLE": 621063, "FOAM": 186464}}
+Replay 275 265012 0.8901961445808411 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0275.part.png'
+Time: 00:06.27 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 275, "width": 1920, "height": 1080, "sec": 6.863, "size": 10931816, "vertices": 265012, "particles": {"FLIP": 266853, "SPRAY": 15224, "BUBBLE": 622548, "FOAM": 187120}}
+Replay 276 265190 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0276.part.png'
+Time: 00:06.33 (Saving: 00:00.71)
+
+FRAME {"side": "A", "f": 276, "width": 1920, "height": 1080, "sec": 6.921, "size": 10957854, "vertices": 265190, "particles": {"FLIP": 266783, "SPRAY": 14637, "BUBBLE": 626891, "FOAM": 186100}}
+Replay 277 265244 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0277.part.png'
+Time: 00:06.35 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 277, "width": 1920, "height": 1080, "sec": 6.96, "size": 10923390, "vertices": 265244, "particles": {"FLIP": 267012, "SPRAY": 14558, "BUBBLE": 628290, "FOAM": 187423}}
+Replay 278 265392 0.8862745761871338 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0278.part.png'
+Time: 00:06.39 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 278, "width": 1920, "height": 1080, "sec": 6.984, "size": 10948018, "vertices": 265392, "particles": {"FLIP": 267157, "SPRAY": 14833, "BUBBLE": 629431, "FOAM": 188550}}
+Replay 279 265078 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0279.part.png'
+Time: 00:06.33 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 279, "width": 1920, "height": 1080, "sec": 6.927, "size": 10937071, "vertices": 265078, "particles": {"FLIP": 266989, "SPRAY": 15187, "BUBBLE": 631679, "FOAM": 188487}}
+Replay 281 264518 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0281.part.png'
+Time: 00:06.34 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 281, "width": 1920, "height": 1080, "sec": 6.929, "size": 10932218, "vertices": 264518, "particles": {"FLIP": 267171, "SPRAY": 14479, "BUBBLE": 637590, "FOAM": 188343}}
+Replay 282 264244 0.8784314393997192 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0282.part.png'
+Time: 00:06.32 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 282, "width": 1920, "height": 1080, "sec": 6.918, "size": 10962823, "vertices": 264244, "particles": {"FLIP": 267241, "SPRAY": 14785, "BUBBLE": 637906, "FOAM": 190221}}
+Replay 283 263084 0.8784314393997192 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0283.part.png'
+Time: 00:06.36 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 283, "width": 1920, "height": 1080, "sec": 6.965, "size": 10933221, "vertices": 263084, "particles": {"FLIP": 266115, "SPRAY": 14970, "BUBBLE": 640643, "FOAM": 189711}}
+Replay 284 262894 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0284.part.png'
+Time: 00:06.34 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 284, "width": 1920, "height": 1080, "sec": 6.932, "size": 10962732, "vertices": 262894, "particles": {"FLIP": 266095, "SPRAY": 14874, "BUBBLE": 643256, "FOAM": 189752}}
+Replay 285 262836 0.8784314393997192 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0285.part.png'
+Time: 00:06.41 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 285, "width": 1920, "height": 1080, "sec": 7.009, "size": 10934087, "vertices": 262836, "particles": {"FLIP": 265950, "SPRAY": 15340, "BUBBLE": 644660, "FOAM": 190481}}
+Replay 286 262940 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0286.part.png'
+Time: 00:06.32 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 286, "width": 1920, "height": 1080, "sec": 6.914, "size": 10951387, "vertices": 262940, "particles": {"FLIP": 266015, "SPRAY": 15325, "BUBBLE": 647086, "FOAM": 190640}}
+Replay 287 263132 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0287.part.png'
+Time: 00:06.32 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 287, "width": 1920, "height": 1080, "sec": 6.916, "size": 10938763, "vertices": 263132, "particles": {"FLIP": 265846, "SPRAY": 15488, "BUBBLE": 648150, "FOAM": 191991}}
+Replay 288 263252 0.874509871006012 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0288.part.png'
+Time: 00:06.34 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 288, "width": 1920, "height": 1080, "sec": 6.922, "size": 10967006, "vertices": 263252, "particles": {"FLIP": 265744, "SPRAY": 15545, "BUBBLE": 650344, "FOAM": 192294}}
+Replay 289 263106 0.8901961445808411 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0289.part.png'
+Time: 00:06.36 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 289, "width": 1920, "height": 1080, "sec": 6.96, "size": 10938651, "vertices": 263106, "particles": {"FLIP": 265448, "SPRAY": 15096, "BUBBLE": 651561, "FOAM": 194151}}
+Replay 290 263244 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0290.part.png'
+Time: 00:06.30 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 290, "width": 1920, "height": 1080, "sec": 6.894, "size": 10953182, "vertices": 263244, "particles": {"FLIP": 265422, "SPRAY": 14974, "BUBBLE": 653202, "FOAM": 195267}}
+Replay 291 263202 0.8823530077934265 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0291.part.png'
+Time: 00:06.32 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 291, "width": 1920, "height": 1080, "sec": 6.92, "size": 10938930, "vertices": 263202, "particles": {"FLIP": 265465, "SPRAY": 14149, "BUBBLE": 655579, "FOAM": 196298}}
+Replay 292 263060 0.8941177129745483 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0292.part.png'
+Time: 00:06.35 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 292, "width": 1920, "height": 1080, "sec": 6.948, "size": 10947523, "vertices": 263060, "particles": {"FLIP": 265414, "SPRAY": 13923, "BUBBLE": 658225, "FOAM": 196452}}
+Replay 293 262972 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0293.part.png'
+Time: 00:06.33 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 293, "width": 1920, "height": 1080, "sec": 6.927, "size": 10942089, "vertices": 262972, "particles": {"FLIP": 265527, "SPRAY": 13905, "BUBBLE": 660969, "FOAM": 196231}}
+Replay 294 262954 0.9019609093666077 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0294.part.png'
+Time: 00:06.36 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 294, "width": 1920, "height": 1080, "sec": 6.964, "size": 10940693, "vertices": 262954, "particles": {"FLIP": 265456, "SPRAY": 13790, "BUBBLE": 662215, "FOAM": 197679}}
+Replay 295 262710 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0295.part.png'
+Time: 00:06.40 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 295, "width": 1920, "height": 1080, "sec": 6.999, "size": 10943843, "vertices": 262710, "particles": {"FLIP": 265499, "SPRAY": 13807, "BUBBLE": 665705, "FOAM": 196895}}
+Replay 297 262062 0.9019609093666077 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0297.part.png'
+Time: 00:06.41 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 297, "width": 1920, "height": 1080, "sec": 7.018, "size": 10960795, "vertices": 262062, "particles": {"FLIP": 265417, "SPRAY": 14313, "BUBBLE": 657096, "FOAM": 211316}}
+Replay 298 261856 0.8941177129745483 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0298.part.png'
+Time: 00:06.36 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 298, "width": 1920, "height": 1080, "sec": 6.958, "size": 10933495, "vertices": 261856, "particles": {"FLIP": 265194, "SPRAY": 14392, "BUBBLE": 657856, "FOAM": 213980}}
+Replay 299 261636 0.8941177129745483 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0299.part.png'
+Time: 00:06.35 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 299, "width": 1920, "height": 1080, "sec": 6.953, "size": 10972214, "vertices": 261636, "particles": {"FLIP": 265205, "SPRAY": 14366, "BUBBLE": 661010, "FOAM": 214496}}
+Replay 300 261464 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0300.part.png'
+Time: 00:06.42 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 300, "width": 1920, "height": 1080, "sec": 7.029, "size": 10950848, "vertices": 261464, "particles": {"FLIP": 265051, "SPRAY": 14283, "BUBBLE": 663319, "FOAM": 216023}}
+Replay 301 261738 0.9019609093666077 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0301.part.png'
+Time: 00:06.39 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 301, "width": 1920, "height": 1080, "sec": 6.989, "size": 10961853, "vertices": 261738, "particles": {"FLIP": 264916, "SPRAY": 14551, "BUBBLE": 665192, "FOAM": 217649}}
+Replay 302 262098 0.9058824181556702 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0302.part.png'
+Time: 00:06.43 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 302, "width": 1920, "height": 1080, "sec": 7.037, "size": 10968199, "vertices": 262098, "particles": {"FLIP": 264913, "SPRAY": 15094, "BUBBLE": 668231, "FOAM": 217840}}
+Replay 303 262434 0.9019609093666077 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0303.part.png'
+Time: 00:06.48 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 303, "width": 1920, "height": 1080, "sec": 7.085, "size": 10955827, "vertices": 262434, "particles": {"FLIP": 265039, "SPRAY": 14846, "BUBBLE": 671429, "FOAM": 218544}}
+Replay 304 262394 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0304.part.png'
+Time: 00:06.39 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 304, "width": 1920, "height": 1080, "sec": 6.992, "size": 10982860, "vertices": 262394, "particles": {"FLIP": 265154, "SPRAY": 14599, "BUBBLE": 673419, "FOAM": 220394}}
+Replay 305 262428 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0305.part.png'
+Time: 00:06.33 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 305, "width": 1920, "height": 1080, "sec": 6.935, "size": 10947334, "vertices": 262428, "particles": {"FLIP": 265108, "SPRAY": 14679, "BUBBLE": 678640, "FOAM": 218656}}
+Replay 306 261928 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0306.part.png'
+Time: 00:06.38 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 306, "width": 1920, "height": 1080, "sec": 6.988, "size": 10987194, "vertices": 261928, "particles": {"FLIP": 264895, "SPRAY": 14874, "BUBBLE": 682235, "FOAM": 218376}}
+Replay 307 261766 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0307.part.png'
+Time: 00:06.40 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 307, "width": 1920, "height": 1080, "sec": 7.013, "size": 10970041, "vertices": 261766, "particles": {"FLIP": 265029, "SPRAY": 14925, "BUBBLE": 683969, "FOAM": 219811}}
+Replay 308 262100 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0308.part.png'
+Time: 00:06.36 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 308, "width": 1920, "height": 1080, "sec": 6.962, "size": 10972797, "vertices": 262100, "particles": {"FLIP": 265095, "SPRAY": 15066, "BUBBLE": 687149, "FOAM": 219573}}
+Replay 309 262102 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0309.part.png'
+Time: 00:06.38 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 309, "width": 1920, "height": 1080, "sec": 6.987, "size": 10988531, "vertices": 262102, "particles": {"FLIP": 264818, "SPRAY": 15035, "BUBBLE": 687898, "FOAM": 222020}}
+Replay 310 262016 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0310.part.png'
+Time: 00:06.39 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 310, "width": 1920, "height": 1080, "sec": 7.002, "size": 10967859, "vertices": 262016, "particles": {"FLIP": 265034, "SPRAY": 15250, "BUBBLE": 690214, "FOAM": 222679}}
+Replay 311 261802 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0311.part.png'
+Time: 00:06.36 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 311, "width": 1920, "height": 1080, "sec": 6.968, "size": 10999443, "vertices": 261802, "particles": {"FLIP": 264888, "SPRAY": 15192, "BUBBLE": 694238, "FOAM": 221950}}
+Replay 313 260392 0.9058824181556702 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0313.part.png'
+Time: 00:06.27 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 313, "width": 1920, "height": 1080, "sec": 6.875, "size": 10990572, "vertices": 260392, "particles": {"FLIP": 264157, "SPRAY": 13787, "BUBBLE": 706741, "FOAM": 217230}}
+Replay 314 260434 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0314.part.png'
+Time: 00:06.43 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 314, "width": 1920, "height": 1080, "sec": 7.046, "size": 10998478, "vertices": 260434, "particles": {"FLIP": 264213, "SPRAY": 13716, "BUBBLE": 709682, "FOAM": 217613}}
+Replay 315 260230 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0315.part.png'
+Time: 00:06.25 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 315, "width": 1920, "height": 1080, "sec": 6.864, "size": 10981288, "vertices": 260230, "particles": {"FLIP": 264468, "SPRAY": 13267, "BUBBLE": 713351, "FOAM": 217563}}
+Replay 316 260068 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0316.part.png'
+Time: 00:06.36 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 316, "width": 1920, "height": 1080, "sec": 6.964, "size": 11005682, "vertices": 260068, "particles": {"FLIP": 264808, "SPRAY": 13371, "BUBBLE": 717210, "FOAM": 216732}}
+Replay 317 259802 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0317.part.png'
+Time: 00:06.27 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 317, "width": 1920, "height": 1080, "sec": 6.879, "size": 11007258, "vertices": 259802, "particles": {"FLIP": 265098, "SPRAY": 13446, "BUBBLE": 721431, "FOAM": 215550}}
+Replay 318 259926 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0318.part.png'
+Time: 00:06.26 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 318, "width": 1920, "height": 1080, "sec": 6.881, "size": 10978253, "vertices": 259926, "particles": {"FLIP": 265396, "SPRAY": 13319, "BUBBLE": 725462, "FOAM": 214670}}
+Replay 319 259954 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0319.part.png'
+Time: 00:06.32 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 319, "width": 1920, "height": 1080, "sec": 6.938, "size": 11004056, "vertices": 259954, "particles": {"FLIP": 265765, "SPRAY": 13206, "BUBBLE": 731020, "FOAM": 212324}}
+Replay 320 259904 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0320.part.png'
+Time: 00:06.28 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 320, "width": 1920, "height": 1080, "sec": 6.894, "size": 10996697, "vertices": 259904, "particles": {"FLIP": 265897, "SPRAY": 13430, "BUBBLE": 734427, "FOAM": 211801}}
+Replay 321 259890 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0321.part.png'
+Time: 00:06.26 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 321, "width": 1920, "height": 1080, "sec": 6.887, "size": 10992523, "vertices": 259890, "particles": {"FLIP": 266339, "SPRAY": 13016, "BUBBLE": 739104, "FOAM": 210642}}
+Replay 322 259916 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0322.part.png'
+Time: 00:06.36 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 322, "width": 1920, "height": 1080, "sec": 6.98, "size": 11009875, "vertices": 259916, "particles": {"FLIP": 266794, "SPRAY": 12782, "BUBBLE": 744806, "FOAM": 208280}}
+Replay 323 260138 0.8980393409729004 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0323.part.png'
+Time: 00:06.39 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 323, "width": 1920, "height": 1080, "sec": 7.015, "size": 11004688, "vertices": 260138, "particles": {"FLIP": 267202, "SPRAY": 12773, "BUBBLE": 746979, "FOAM": 209318}}
+Replay 324 260540 0.9019609093666077 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0324.part.png'
+Time: 00:06.35 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 324, "width": 1920, "height": 1080, "sec": 6.979, "size": 10987549, "vertices": 260540, "particles": {"FLIP": 267683, "SPRAY": 12730, "BUBBLE": 749829, "FOAM": 209731}}
+Replay 325 260838 0.9019609093666077 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0325.part.png'
+Time: 00:06.37 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 325, "width": 1920, "height": 1080, "sec": 7.001, "size": 11001775, "vertices": 260838, "particles": {"FLIP": 267830, "SPRAY": 12616, "BUBBLE": 753403, "FOAM": 209537}}
+Replay 326 261188 0.9019609093666077 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0326.part.png'
+Time: 00:06.34 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 326, "width": 1920, "height": 1080, "sec": 6.962, "size": 10987614, "vertices": 261188, "particles": {"FLIP": 268164, "SPRAY": 12143, "BUBBLE": 759083, "FOAM": 207565}}
+Replay 327 261338 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0327.part.png'
+Time: 00:06.40 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 327, "width": 1920, "height": 1080, "sec": 7.025, "size": 10976876, "vertices": 261338, "particles": {"FLIP": 268622, "SPRAY": 13018, "BUBBLE": 745395, "FOAM": 223751}}
+Replay 328 261402 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0328.part.png'
+Time: 00:06.40 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 328, "width": 1920, "height": 1080, "sec": 7.025, "size": 11002248, "vertices": 261402, "particles": {"FLIP": 269085, "SPRAY": 12992, "BUBBLE": 748171, "FOAM": 224481}}
+Replay 329 261322 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0329.part.png'
+Time: 00:06.38 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 329, "width": 1920, "height": 1080, "sec": 7.012, "size": 10998933, "vertices": 261322, "particles": {"FLIP": 269293, "SPRAY": 12650, "BUBBLE": 748217, "FOAM": 228270}}
+Replay 330 261204 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0330.part.png'
+Time: 00:06.37 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 330, "width": 1920, "height": 1080, "sec": 6.996, "size": 10995306, "vertices": 261204, "particles": {"FLIP": 269465, "SPRAY": 12294, "BUBBLE": 753604, "FOAM": 226811}}
+Replay 331 260798 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0331.part.png'
+Time: 00:06.32 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 331, "width": 1920, "height": 1080, "sec": 6.946, "size": 11005373, "vertices": 260798, "particles": {"FLIP": 269789, "SPRAY": 12252, "BUBBLE": 754269, "FOAM": 229797}}
+Replay 332 260564 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0332.part.png'
+Time: 00:06.38 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 332, "width": 1920, "height": 1080, "sec": 7.004, "size": 11005589, "vertices": 260564, "particles": {"FLIP": 270129, "SPRAY": 12321, "BUBBLE": 753025, "FOAM": 234689}}
+Replay 333 260700 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0333.part.png'
+Time: 00:06.32 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 333, "width": 1920, "height": 1080, "sec": 6.946, "size": 10979648, "vertices": 260700, "particles": {"FLIP": 270581, "SPRAY": 12379, "BUBBLE": 752113, "FOAM": 239400}}
+Replay 334 260644 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0334.part.png'
+Time: 00:06.36 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 334, "width": 1920, "height": 1080, "sec": 7.002, "size": 10998501, "vertices": 260644, "particles": {"FLIP": 271027, "SPRAY": 12314, "BUBBLE": 752346, "FOAM": 243039}}
+Replay 335 260876 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0335.part.png'
+Time: 00:06.79 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 335, "width": 1920, "height": 1080, "sec": 7.42, "size": 11006350, "vertices": 260876, "particles": {"FLIP": 271414, "SPRAY": 12769, "BUBBLE": 754988, "FOAM": 243772}}
+Replay 336 261554 0.9058824181556702 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0336.part.png'
+Time: 00:07.07 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 336, "width": 1920, "height": 1080, "sec": 7.74, "size": 10991827, "vertices": 261554, "particles": {"FLIP": 271460, "SPRAY": 13038, "BUBBLE": 754422, "FOAM": 247936}}
+Replay 337 261956 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0337.part.png'
+Time: 00:07.46 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 337, "width": 1920, "height": 1080, "sec": 8.112, "size": 10992113, "vertices": 261956, "particles": {"FLIP": 271772, "SPRAY": 13006, "BUBBLE": 757050, "FOAM": 249083}}
+Replay 338 262188 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0338.part.png'
+Time: 00:07.07 (Saving: 00:00.72)
+
+FRAME {"side": "A", "f": 338, "width": 1920, "height": 1080, "sec": 7.722, "size": 11013486, "vertices": 262188, "particles": {"FLIP": 271956, "SPRAY": 12816, "BUBBLE": 761427, "FOAM": 248553}}
+Replay 339 262304 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0339.part.png'
+Time: 00:06.96 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 339, "width": 1920, "height": 1080, "sec": 7.64, "size": 11015017, "vertices": 262304, "particles": {"FLIP": 271940, "SPRAY": 13008, "BUBBLE": 764744, "FOAM": 248427}}
+Replay 340 262402 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0340.part.png'
+Time: 00:06.90 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 340, "width": 1920, "height": 1080, "sec": 7.555, "size": 10995549, "vertices": 262402, "particles": {"FLIP": 272034, "SPRAY": 13061, "BUBBLE": 767002, "FOAM": 249043}}
+Replay 341 262482 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0341.part.png'
+Time: 00:06.83 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 341, "width": 1920, "height": 1080, "sec": 7.475, "size": 10986121, "vertices": 262482, "particles": {"FLIP": 272162, "SPRAY": 13401, "BUBBLE": 768854, "FOAM": 249573}}
+Replay 342 262884 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0342.part.png'
+Time: 00:06.63 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 342, "width": 1920, "height": 1080, "sec": 7.312, "size": 10996290, "vertices": 262884, "particles": {"FLIP": 272369, "SPRAY": 13275, "BUBBLE": 773451, "FOAM": 247884}}
+Replay 343 263256 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0343.part.png'
+Time: 00:06.64 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 343, "width": 1920, "height": 1080, "sec": 7.292, "size": 11006314, "vertices": 263256, "particles": {"FLIP": 272551, "SPRAY": 12857, "BUBBLE": 779665, "FOAM": 244986}}
+Replay 344 263556 0.9058824181556702 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0344.part.png'
+Time: 00:06.59 (Saving: 00:00.78)
+
+FRAME {"side": "A", "f": 344, "width": 1920, "height": 1080, "sec": 7.241, "size": 10987844, "vertices": 263556, "particles": {"FLIP": 272725, "SPRAY": 11725, "BUBBLE": 785398, "FOAM": 243239}}
+Replay 345 263874 0.9058824181556702 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0345.part.png'
+Time: 00:06.57 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 345, "width": 1920, "height": 1080, "sec": 7.244, "size": 10980587, "vertices": 263874, "particles": {"FLIP": 273035, "SPRAY": 11285, "BUBBLE": 789071, "FOAM": 242820}}
+Replay 346 264098 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0346.part.png'
+Time: 00:06.54 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 346, "width": 1920, "height": 1080, "sec": 7.195, "size": 10998353, "vertices": 264098, "particles": {"FLIP": 273506, "SPRAY": 11453, "BUBBLE": 789847, "FOAM": 244671}}
+Replay 347 264198 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0347.part.png'
+Time: 00:06.40 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 347, "width": 1920, "height": 1080, "sec": 7.052, "size": 11010756, "vertices": 264198, "particles": {"FLIP": 273580, "SPRAY": 11586, "BUBBLE": 788674, "FOAM": 248502}}
+Replay 348 264220 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0348.part.png'
+Time: 00:06.50 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 348, "width": 1920, "height": 1080, "sec": 7.161, "size": 11004980, "vertices": 264220, "particles": {"FLIP": 273738, "SPRAY": 11141, "BUBBLE": 790196, "FOAM": 250246}}
+Replay 349 264158 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0349.part.png'
+Time: 00:06.36 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 349, "width": 1920, "height": 1080, "sec": 7.041, "size": 10981752, "vertices": 264158, "particles": {"FLIP": 273952, "SPRAY": 11056, "BUBBLE": 790546, "FOAM": 252741}}
+Replay 350 264032 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0350.part.png'
+Time: 00:06.31 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 350, "width": 1920, "height": 1080, "sec": 6.976, "size": 10995678, "vertices": 264032, "particles": {"FLIP": 273957, "SPRAY": 10674, "BUBBLE": 792342, "FOAM": 254081}}
+Replay 351 264176 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0351.part.png'
+Time: 00:06.37 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 351, "width": 1920, "height": 1080, "sec": 7.025, "size": 11005466, "vertices": 264176, "particles": {"FLIP": 274250, "SPRAY": 10467, "BUBBLE": 792214, "FOAM": 257149}}
+Replay 353 263878 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0353.part.png'
+Time: 00:06.28 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 353, "width": 1920, "height": 1080, "sec": 6.953, "size": 11006125, "vertices": 263878, "particles": {"FLIP": 274773, "SPRAY": 10173, "BUBBLE": 788742, "FOAM": 266362}}
+Replay 354 263860 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0354.part.png'
+Time: 00:06.19 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 354, "width": 1920, "height": 1080, "sec": 6.855, "size": 10983933, "vertices": 263860, "particles": {"FLIP": 275186, "SPRAY": 10185, "BUBBLE": 788532, "FOAM": 269235}}
+Replay 355 263046 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0355.part.png'
+Time: 00:06.10 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 355, "width": 1920, "height": 1080, "sec": 6.746, "size": 10988545, "vertices": 263046, "particles": {"FLIP": 274513, "SPRAY": 10067, "BUBBLE": 788099, "FOAM": 272193}}
+Replay 356 263178 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0356.part.png'
+Time: 00:06.05 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 356, "width": 1920, "height": 1080, "sec": 6.728, "size": 11003688, "vertices": 263178, "particles": {"FLIP": 274643, "SPRAY": 9903, "BUBBLE": 788947, "FOAM": 274127}}
+Replay 357 263254 0.9098039269447327 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0357.part.png'
+Time: 00:05.88 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 357, "width": 1920, "height": 1080, "sec": 6.539, "size": 11018330, "vertices": 263254, "particles": {"FLIP": 274749, "SPRAY": 9431, "BUBBLE": 789526, "FOAM": 276588}}
+Replay 358 263422 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0358.part.png'
+Time: 00:05.97 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 358, "width": 1920, "height": 1080, "sec": 6.623, "size": 11010484, "vertices": 263422, "particles": {"FLIP": 275026, "SPRAY": 9534, "BUBBLE": 790299, "FOAM": 278218}}
+Replay 359 263780 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0359.part.png'
+Time: 00:06.02 (Saving: 00:00.89)
+
+FRAME {"side": "A", "f": 359, "width": 1920, "height": 1080, "sec": 6.7, "size": 10999355, "vertices": 263780, "particles": {"FLIP": 275241, "SPRAY": 9800, "BUBBLE": 789640, "FOAM": 281049}}
+Replay 360 263776 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0360.part.png'
+Time: 00:06.14 (Saving: 00:00.80)
+
+FRAME {"side": "A", "f": 360, "width": 1920, "height": 1080, "sec": 6.832, "size": 10973874, "vertices": 263776, "particles": {"FLIP": 275056, "SPRAY": 9631, "BUBBLE": 789328, "FOAM": 283884}}
+Replay 361 263960 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0361.part.png'
+Time: 00:06.04 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 361, "width": 1920, "height": 1080, "sec": 6.714, "size": 10986556, "vertices": 263960, "particles": {"FLIP": 275207, "SPRAY": 9582, "BUBBLE": 792427, "FOAM": 283145}}
+Replay 362 263970 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0362.part.png'
+Time: 00:05.99 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 362, "width": 1920, "height": 1080, "sec": 6.666, "size": 11000870, "vertices": 263970, "particles": {"FLIP": 275550, "SPRAY": 9458, "BUBBLE": 793558, "FOAM": 284407}}
+Replay 363 264406 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0363.part.png'
+Time: 00:05.96 (Saving: 00:00.82)
+
+FRAME {"side": "A", "f": 363, "width": 1920, "height": 1080, "sec": 6.63, "size": 11012355, "vertices": 264406, "particles": {"FLIP": 275749, "SPRAY": 9603, "BUBBLE": 794932, "FOAM": 285001}}
+Replay 364 264488 0.9137254953384399 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0364.part.png'
+Time: 00:06.07 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 364, "width": 1920, "height": 1080, "sec": 6.734, "size": 11018907, "vertices": 264488, "particles": {"FLIP": 275959, "SPRAY": 9835, "BUBBLE": 795452, "FOAM": 286349}}
+Replay 365 264818 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0365.part.png'
+Time: 00:06.05 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 365, "width": 1920, "height": 1080, "sec": 6.687, "size": 11019479, "vertices": 264818, "particles": {"FLIP": 276152, "SPRAY": 9697, "BUBBLE": 798445, "FOAM": 285603}}
+Replay 366 265014 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0366.part.png'
+Time: 00:06.08 (Saving: 00:00.86)
+
+FRAME {"side": "A", "f": 366, "width": 1920, "height": 1080, "sec": 6.777, "size": 11011092, "vertices": 265014, "particles": {"FLIP": 276419, "SPRAY": 10186, "BUBBLE": 798972, "FOAM": 286639}}
+Replay 367 265428 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0367.part.png'
+Time: 00:06.04 (Saving: 00:00.83)
+
+FRAME {"side": "A", "f": 367, "width": 1920, "height": 1080, "sec": 6.725, "size": 11003116, "vertices": 265428, "particles": {"FLIP": 276575, "SPRAY": 10045, "BUBBLE": 802481, "FOAM": 285255}}
+Replay 368 265414 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0368.part.png'
+Time: 00:06.12 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 368, "width": 1920, "height": 1080, "sec": 6.801, "size": 11002421, "vertices": 265414, "particles": {"FLIP": 276776, "SPRAY": 10030, "BUBBLE": 802551, "FOAM": 287155}}
+Replay 369 265634 0.921568751335144 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0369.part.png'
+Time: 00:06.18 (Saving: 00:00.89)
+
+FRAME {"side": "A", "f": 369, "width": 1920, "height": 1080, "sec": 6.868, "size": 10991832, "vertices": 265634, "particles": {"FLIP": 276808, "SPRAY": 9773, "BUBBLE": 803379, "FOAM": 288473}}
+Replay 370 265840 0.921568751335144 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0370.part.png'
+Time: 00:06.21 (Saving: 00:00.81)
+
+FRAME {"side": "A", "f": 370, "width": 1920, "height": 1080, "sec": 6.887, "size": 11003970, "vertices": 265840, "particles": {"FLIP": 277085, "SPRAY": 9598, "BUBBLE": 805302, "FOAM": 288547}}
+Replay 371 266084 0.921568751335144 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0371.part.png'
+Time: 00:06.28 (Saving: 00:00.88)
+
+FRAME {"side": "A", "f": 371, "width": 1920, "height": 1080, "sec": 6.94, "size": 11002178, "vertices": 266084, "particles": {"FLIP": 277206, "SPRAY": 9926, "BUBBLE": 806974, "FOAM": 288388}}
+Replay 372 266292 0.921568751335144 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0372.part.png'
+Time: 00:06.06 (Saving: 00:00.85)
+
+FRAME {"side": "A", "f": 372, "width": 1920, "height": 1080, "sec": 6.724, "size": 11008663, "vertices": 266292, "particles": {"FLIP": 277502, "SPRAY": 10308, "BUBBLE": 810279, "FOAM": 286559}}
+Replay 373 266352 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0373.part.png'
+Time: 00:06.12 (Saving: 00:00.84)
+
+FRAME {"side": "A", "f": 373, "width": 1920, "height": 1080, "sec": 6.82, "size": 11008065, "vertices": 266352, "particles": {"FLIP": 277697, "SPRAY": 10131, "BUBBLE": 810140, "FOAM": 288707}}
+Replay 374 266488 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0374.part.png'
+Time: 00:06.19 (Saving: 00:00.75)
+
+FRAME {"side": "A", "f": 374, "width": 1920, "height": 1080, "sec": 6.856, "size": 11013330, "vertices": 266488, "particles": {"FLIP": 277882, "SPRAY": 10212, "BUBBLE": 809775, "FOAM": 290762}}
+Replay 375 266482 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0375.part.png'
+Time: 00:06.14 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 375, "width": 1920, "height": 1080, "sec": 6.8, "size": 11012282, "vertices": 266482, "particles": {"FLIP": 277982, "SPRAY": 10268, "BUBBLE": 811922, "FOAM": 290245}}
+Replay 376 266648 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0376.part.png'
+Time: 00:06.19 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 376, "width": 1920, "height": 1080, "sec": 6.861, "size": 11021475, "vertices": 266648, "particles": {"FLIP": 278110, "SPRAY": 10399, "BUBBLE": 811215, "FOAM": 292500}}
+Replay 377 266698 0.921568751335144 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0377.part.png'
+Time: 00:06.18 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 377, "width": 1920, "height": 1080, "sec": 6.837, "size": 11024337, "vertices": 266698, "particles": {"FLIP": 278416, "SPRAY": 10310, "BUBBLE": 808843, "FOAM": 296588}}
+Replay 378 266804 0.921568751335144 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0378.part.png'
+Time: 00:06.19 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 378, "width": 1920, "height": 1080, "sec": 6.863, "size": 11017040, "vertices": 266804, "particles": {"FLIP": 278679, "SPRAY": 10244, "BUBBLE": 807549, "FOAM": 299471}}
+Replay 379 266986 0.921568751335144 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0379.part.png'
+Time: 00:06.20 (Saving: 00:00.77)
+
+FRAME {"side": "A", "f": 379, "width": 1920, "height": 1080, "sec": 6.879, "size": 11010839, "vertices": 266986, "particles": {"FLIP": 278782, "SPRAY": 10235, "BUBBLE": 807671, "FOAM": 300881}}
+Replay 381 267058 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0381.part.png'
+Time: 00:06.19 (Saving: 00:00.73)
+
+FRAME {"side": "A", "f": 381, "width": 1920, "height": 1080, "sec": 6.864, "size": 11009944, "vertices": 267058, "particles": {"FLIP": 278869, "SPRAY": 10203, "BUBBLE": 809759, "FOAM": 301794}}
+Replay 382 267064 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0382.part.png'
+Time: 00:06.20 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 382, "width": 1920, "height": 1080, "sec": 6.863, "size": 11000371, "vertices": 267064, "particles": {"FLIP": 279057, "SPRAY": 10259, "BUBBLE": 810124, "FOAM": 302809}}
+Replay 383 267110 0.917647123336792 mesh True density True
+Saved: 'PACKAGE\04_render\shot_01\jetty_0383.part.png'
+Time: 00:06.15 (Saving: 00:00.74)
+
+FRAME {"side": "A", "f": 383, "width": 1920, "height": 1080, "sec": 6.809, "size": 11001645, "vertices": 267110, "particles": {"FLIP": 279219, "SPRAY": 10241, "BUBBLE": 809352, "FOAM": 304999}}
+
+Blender quit

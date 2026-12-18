@@ -1,0 +1,7 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Remap //../03_cache/A True True True
+Info: Saved "A_North_Channel.blend"
+Blender 4.2.23 LTS (hash d0cbe84903e8 built 2026-07-21 01:34:46)
+Read blend: "BAKE\A\jetty.blend"
+
+Blender quit
